@@ -1,0 +1,307 @@
+3D model credits - all files downloaded from poly.pizza on 2026-11-02
+All models: CC0 1.0 Universal (public domain dedication) - attribution not required, given as courtesy.
+Authors: Quaternius (https://quaternius.com), CircuitZ (https://poly.pizza/u/CircuitZ), Kenney (https://kenney.nl)
+
+file                       | title                  | author     | license | source
+creatures/wolf.glb (no longer in the game: its skeleton and clips live on in sf/grey_wolf) | Wolf (box-projected UVs added so a fur photo lies over its colours; _soft smoothed; _skin: the fur_wolf photo baked on from all sides, tools/bake_skin_glb.py + skin_into_glb.py) | Quaternius | CC0 1.0 | https://poly.pizza/m/P1gU3Qkr9r (file: https://static.poly.pizza/f1d12388-e39b-4157-b32a-646a1d089fc4.glb)
+nature/tree_pine_1.glb     | Pine                   | Quaternius | CC0 1.0 | https://poly.pizza/m/igSu0cPoBz (file: https://static.poly.pizza/712aaefa-ae7f-4cb3-8834-a1b8860df3b2.glb)
+nature/tree_pine_2.glb     | Pine                   | Quaternius | CC0 1.0 | https://poly.pizza/m/699sFuLCN2 (file: https://static.poly.pizza/c55b8641-4679-4a85-8bd8-2a20e79abecd.glb)
+nature/tree_oak_1.glb      | Tree                   | Quaternius | CC0 1.0 | https://poly.pizza/m/qZtx0AHhcy (file: https://static.poly.pizza/24cf9df9-435f-408e-971b-640d670ce973.glb)
+nature/tree_oak_2.glb      | Tree                   | Quaternius | CC0 1.0 | https://poly.pizza/m/t9KbsfYdXz (file: https://static.poly.pizza/7f84a768-ac30-48d4-9c5d-f760492e7867.glb)
+nature/rock_1.glb          | Rock                   | Quaternius | CC0 1.0 | https://poly.pizza/m/cg6yBEddtZ (file: https://static.poly.pizza/ae83b677-3a64-4670-aff7-f7f61348c40b.glb)
+nature/rock_2.glb          | Rock                   | Quaternius | CC0 1.0 | https://poly.pizza/m/6cytS1cPiL (file: https://static.poly.pizza/8352f36b-fe87-43d6-ac84-8b1b06ef902f.glb)
+nature/rock_3.glb          | Rock                   | Quaternius | CC0 1.0 | https://poly.pizza/m/RtLRqYjfMs (file: https://static.poly.pizza/87d3dfd2-de47-4b03-b9f1-4c84c2a605b0.glb)
+nature/bush.glb            | Bush                   | Quaternius | CC0 1.0 | https://poly.pizza/m/ooG6CkLyE8 (file: https://static.poly.pizza/6bbb833e-26cb-4bf9-ae67-a31b98e30bd9.glb)
+nature/grass.glb           | Tall Grass             | Quaternius | CC0 1.0 | https://poly.pizza/m/JSIYtscPmP (file: https://static.poly.pizza/83f8e6d6-fa7e-4cd8-a0ef-8c51d0ff4e88.glb)
+props/campfire.glb         | Bonfire                | Quaternius | CC0 1.0 | https://poly.pizza/m/Azj9hJwwwG (file: https://static.poly.pizza/e96d5573-fa3a-47ad-bae0-0ef9640026fa.glb)
+props/wood_log.glb         | Wood Log               | Quaternius | CC0 1.0 | https://poly.pizza/m/L4E32Wee6C (file: https://static.poly.pizza/89d5c7b9-0735-4640-913d-87261dfecd32.glb)
+props/log_pile.glb         | Logs                   | Quaternius | CC0 1.0 | https://poly.pizza/m/fei4I7FfrJ (file: https://static.poly.pizza/3acb6479-f0af-42cf-a8ad-ba2742e4bde7.glb)
+weapons/axe.glb            | Axe                    | Quaternius | CC0 1.0 | https://poly.pizza/m/xEhKbBI0Yp (file: https://static.poly.pizza/621ff071-2e11-45d5-ade1-0214b143676f.glb)
+weapons/sword.glb          | Sword                  | Quaternius | CC0 1.0 | https://poly.pizza/m/9lLmH8Et4K (file: https://static.poly.pizza/65837148-8c3c-42d5-9ce7-c55f9295cc7e.glb)
+building/wood_wall.glb     | Wood Fence 1           | CircuitZ   | CC0 1.0 | https://poly.pizza/m/D1OWUkqAgV (file: https://static.poly.pizza/f9a2880d-f338-4819-ba95-ea69d8a113f7.glb)
+building/wood_floor.glb    | Wood Floor 1           | CircuitZ   | CC0 1.0 | https://poly.pizza/m/gjSG8fZtc4 (file: https://static.poly.pizza/6ff1b4cc-6c42-4f87-a681-712f6e78fc87.glb)
+building/wood_door.glb     | Wood Doorway 1         | CircuitZ   | CC0 1.0 | https://poly.pizza/m/aft1cygEgP (file: https://static.poly.pizza/72754221-1c05-48b7-8fbc-826ff039e286.glb)
+building/wood_roof.glb     | Wood Base 5            | CircuitZ   | CC0 1.0 | https://poly.pizza/m/jGWhVOrvhh (file: https://static.poly.pizza/6a69af85-a2f6-48eb-903e-c061ab3b0a0b.glb)
+building/wood_window.glb   | Wood Window 1          | CircuitZ   | CC0 1.0 | https://poly.pizza/m/xe94trnP1j (file: https://static.poly.pizza/7deee649-60fd-4d62-9fd1-4c2c6171f0b4.glb)
+building/wood_pillar.glb   | Post                   | Quaternius | CC0 1.0 | https://poly.pizza/m/jnuIFJsXZJ (file: https://static.poly.pizza/49cda8ae-d734-4bc3-9a2f-7ddfa92fb824.glb)
+building/stairs.glb        | Wood Stairs 1          | CircuitZ   | CC0 1.0 | https://poly.pizza/m/K2ywsz6TS3 (file: https://static.poly.pizza/ef7c9576-cef3-43ef-aef7-0cf3c2131428.glb)
+props/chest.glb            | Chest                  | Quaternius | CC0 1.0 | https://poly.pizza/m/O72u4Drp8k (file: https://static.poly.pizza/803af4ae-433f-4b05-b1f1-c6a2da02d768.glb)
+props/bed.glb              | Bed Twin               | Quaternius | CC0 1.0 | https://poly.pizza/m/9N9rYOD8On (file: https://static.poly.pizza/324fdae1-9f2e-4a61-9cb4-a56a58e61ed4.glb)
+props/workbench.glb        | Workbench              | Kenney     | CC0 1.0 | https://poly.pizza/m/pX3YnfKa6Q (file: https://static.poly.pizza/bdac0bfa-2f3d-4884-b276-fdddf0d4719e.glb)
+nature/berry_bush.glb      | Bush with Berries      | Quaternius | CC0 1.0 | https://poly.pizza/m/TSbIxkDtxF (file: https://static.poly.pizza/30a7c72d-c014-40c4-8e1d-aaa949ebc465.glb)
+nature/mushroom.glb        | Mushroom               | Quaternius | CC0 1.0 | https://poly.pizza/m/db1tjMhmiA (file: https://static.poly.pizza/c30dcc3b-c43d-4ce8-9b2d-6dd942b81fd7.glb)
+nature/pebble.glb          | Rocks                  | Quaternius | CC0 1.0 | https://poly.pizza/m/OQvi8PIZ40 (file: https://static.poly.pizza/c6f65def-08c5-4c81-b17f-f37b171ad911.glb)
+nature/dead_tree.glb       | Dead Tree              | Quaternius | CC0 1.0 | https://poly.pizza/m/MlmK5488ou (file: https://static.poly.pizza/41121684-abaa-4298-a42e-5b538184d11e.glb)
+kaykit/Knight.glb, Barbarian.glb, Mage.glb, Ranger.glb, Rogue.glb, Rogue_Hooded.glb | KayKit - Adventurers (2.0) | Kay Lousberg | CC0 1.0 | https://kaylousberg.itch.io/kaykit-adventurers
+kaykit/items/* (weapons, shields, bows, arrows, textures) | KayKit - Adventurers (2.0) | Kay Lousberg | CC0 1.0 | https://kaylousberg.itch.io/kaykit-adventurers
+kaykit/Rig_Medium_*.glb, kaykit/Mannequin_Medium.glb | KayKit - Character Animations (1.1) | Kay Lousberg | CC0 1.0 | https://kaylousberg.itch.io/kaykit-character-animations
+kaykit/skeletons/* | KayKit - Skeletons (1.1) | Kay Lousberg | CC0 1.0 | https://kaylousberg.itch.io/kaykit-skeletons
+ruins/* (wall_full, wall_broken_1/2, wall_low, wall_half, wall_window, arch_doorway, arch, pillar, pillar_round, pillar_broken, rubble, blocks, stairs, floor_tile, tower_curve, statue; each piece cut out of the pack into its own file) | Modular Ruins Pack | Quaternius | CC0 1.0 | https://poly.pizza/m/F2LAK03B0r (file: https://static.poly.pizza/fa6cf69d-a091-4eb7-b62e-56290d8b9097.glb)
+veg/fir_tree_01_a, veg/fir_tree_01_b (Fir Tree 01), veg/pine_tree_01_a, veg/pine_tree_01_c (Pine Tree 01), veg/island_tree_01, veg/island_tree_02, veg/fir_sapling, veg/pine_sapling_small, veg/fern_02, veg/nettle_plant, veg/grass_medium_01, veg/celandine_01, veg/dandelion_01 | Poly Haven (trunks decimated, leaves baked into cards) | Rob Tuytel, Rico Cilliers | CC0 1.0 | https://polyhaven.com
+veg/shrub_02, veg/shrub_03, veg/grass_medium_02, veg/shrub_sorrel_01, veg/boulder_01, veg/dry_branches_medium_01 | Poly Haven | Rico Cilliers | CC0 1.0 | https://polyhaven.com
+veg/searsia_lucida_a, veg/searsia_lucida_b | Searsia Lucida (Poly Haven) | James Ray Cock, Jenelle van Heerden | CC0 1.0 | https://polyhaven.com/a/searsia_lucida
+veg/periwinkle_plant | Periwinkle Plant (Poly Haven) | Amal Kumar | CC0 1.0 | https://polyhaven.com/a/periwinkle_plant
+veg/rock_moss_set_01, veg/rock_moss_set_02 | Rock Moss Sets (Poly Haven) | Kless Gyzen | CC0 1.0 | https://polyhaven.com/a/rock_moss_set_01
+veg/dead_tree_trunk, veg/tree_stump_01, veg/tree_stump_02 | Poly Haven | Rob Tuytel | CC0 1.0 | https://polyhaven.com
+veg/meadow_grass | clumps assembled from ambientCG Foliage001-003 grass atlases | ambientCG (Lennart Demes) | CC0 1.0 | https://ambientcg.com/view?id=Foliage001
+
+vrs1/male.glb, vrs1/female.glb | Modular 3d male & female (bodies from thehumbug's base meshes; armour from wolkoed and nordwar); converted to glTF | VRS1 | CC-BY 4.0 | https://opengameart.org/content/modular-3d-male-female
+  with: Bandit Armor and Clothes | wolkoed | CC-BY 4.0 | https://sketchfab.com/3d-models/bandit-armor-and-clothes-game-model-d6cf54210a564ff5ab2c288bac7cd66f
+  with: Fantasy scaled armor | nordwar | CC-BY 4.0 | https://sketchfab.com/3d-models/fantasy-scaled-armor-c592ef6e41b346bca2e7de9109388276
+  with: Human base meshes | thehumbug | CC-BY 3.0 | https://opengameart.org/content/human-basaemeshes
+anims/UAL1_Standard.glb, anims/UAL2_Standard.glb | Universal Animation Library 1 and 2 (Standard), retargeted to the humanoid skeleton | Quaternius | CC0 1.0 | https://quaternius.itch.io/universal-animation-library
+anims/KK_Ranged.glb | KayKit - Character Animations (1.1): the ranged clips (a copy of kaykit/Rig_Medium_CombatRanged.glb), retargeted to the humanoid skeleton by anims/bone_map_kaykit.tres; the bow's draw, aim and release | Kay Lousberg | CC0 1.0 | https://kaylousberg.itch.io/kaykit-character-animations
+props2/* (treasure_chest, wooden_crate_01/02, wine_barrel_01, wooden_barrels_01, wooden_bucket_01/02, wooden_lantern_01, wicker_basket_01/02, stone_fire_pit, wooden_stool_01/02, folding_wooden_stool, wooden_table_01/02, ceramic_pot, rusted_spade_01, pickaxe_01, wooden_axe, wooden_axe_02, wooden_axe_03, wooden_hammer_01, wooden_ladder, spinning_wheel_01, wooden_broom, carved_wooden_plate, wooden_bowl_02, wooden_candlestick, modular_wooden_pier, modular_fort_01, gothic_statue, antique_estoc, ornate_medieval_dagger, ornate_medieval_mace, ornate_war_hammer, kite_shield, large_castle_door, large_iron_gate) | Poly Haven models (some decimated, textures re-encoded) | Rico Cilliers, James Ray Cock, Jurita Burger, Kuutti Siitonen, Tina, Josh Dean, Sebastian Platen, Ulan Cabanilla, Ethan Place, Serhii Khromov, Aron Łyczek, Blemonade, Dennis Halbeck, Miroslav Turura, Sofia Pahaoja, Balen, Jan Martens, Benny Weimer | CC0 1.0 | https://polyhaven.com/models
+veg/moss_01, veg/flower_ursinia, veg/weed_plant_02 | Poly Haven (1k glTF, alpha baked into the colour map) | Poly Haven | CC0 1.0 | https://polyhaven.com
+creatures/rabbit/          | Rabbit (rigged, run/jump/sit/die) | Čestmír Dammer (TinyWorlds), idea Rick Hoppmann & Keppu | CC0 1.0 | https://opengameart.org/content/rabbit-0
+creatures/golem/           | Rock Golem (rigged, idle/walk/run/attack/death; converted from .blend, re-textured with our CC0 rock as its own textures were not published) | hendori-sama, umask007, Dm3d (OpenDungeons) | CC-BY 3.0 | https://opengameart.org/content/rock-golem
+castle/modular_fort_01.glb | Modular Fort 01 (towers, walls, gate) | Rico Cilliers (Poly Haven) | CC0 1.0 | https://polyhaven.com/a/modular_fort_01
+village/house_tall, house_chimney, inn, sawmill, smithy, stable, market (.glb) | Fantasy House (x2), Fantasy Inn, Fantasy Sawmill, Blacksmith, Fantasy Stable, Market Stalls Compact (re-textured with our CC0 Poly Haven plaster, wood, roof and stone) | Quaternius | CC0 1.0 | https://poly.pizza/m/BH2XHWUNmF, /m/dcPho4SUA3, /m/x3ZcGn3jr4, /m/alxTTFjKDM, /m/bV52eTG1Aj, /m/qhNQSOGGbi, /m/fmHUuX9AS3
+village/well, cart, fence, hay, bench (.glb) | Well, Cart, Fence, Hay, Bench | Quaternius | CC0 1.0 | https://poly.pizza/m/QlqncKYxXb, /m/l7bDe7ak6j, /m/e02PFKKhbr, /m/Yu8TOERkpw, /m/7uSlZo3n9Y
+veg/rock_face_02/, veg/namaqualand_cliff_01/ | Rock Face 02, Namaqualand Cliff 01 (rock towers) | Poly Haven | CC0 1.0 | https://polyhaven.com/a/rock_face_02, https://polyhaven.com/a/namaqualand_cliff_01
+creatures/chicken/         | Chicken (animated) | Čestmír Dammer (CDmir) | CC0 1.0 | https://opengameart.org/content/chicken-animated
+creatures/rooster/         | Rooster (animated) | Čestmír Dammer (CDmir) | CC0 1.0 | https://opengameart.org/content/rooster-animated
+npc/*.glb                  | Villagers made with MakeHuman / MPFB2 (base body, skins, eyes, system hair: CC0, MakeHuman team) and community clothes listed below; rig "mixamo" from MPFB2 | MakeHuman community | CC0 1.0 | https://static.makehumancommunity.org
+npc/ clothes (CC0)         | Viking tunic, pants, boots, beard and moustache (rehmanpolanski); monk robe (donitz); Mycenaean tunic (wdg); fisherman sweater (MRT); wool pants and ankle boots (toigo); unkempt French braid (elvs) | MakeHuman community asset packs | CC0 1.0 | https://static.makehumancommunity.org/assets/assetpacks.html
+npc/ clothes (CC-BY)       | Medieval dress and medieval boots (punkduck); braid bun hair (elvs); wizard robe (maciekg) | MakeHuman community asset packs | CC-BY 4.0 | https://static.makehumancommunity.org/assets/assetpacks.html
+npc/ second set (CC0)     | Hooded monk robe (donitz); camisole dress with full skirt, cloth shoes (toigo); male boots, hair 05 (culturalibre); Viking moustache (rehmanpolanski); system hair braid01, short03, short04 | MakeHuman community asset packs | CC0 1.0 | https://static.makehumancommunity.org/assets/assetpacks.html
+npc/ second set (CC-BY)   | Winter coat (punkduck, CC-BY 3.0); riding boots (punkduck, CC-BY 4.0); tight leather boots (madmanny, CC-BY) | MakeHuman community asset packs | CC-BY | https://static.makehumancommunity.org/assets/assetpacks.html
+treasure/coin_pile.glb, coin_pouch.glb, sealed_scroll.glb | Coin Piles, Coin Pouch, Scroll | Quaternius | CC0 1.0 | https://poly.pizza/u/Quaternius
+hair/*.glb                 | Player hair and beard: the villagers' MakeHuman hair (short02, short04, unkempt French braid, braid bun) and Viking beard, fitted onto the VRS1 heads (tools/fit_hair.py); see hair/CREDITS.txt | MakeHuman community | CC0 1.0 / CC-BY 4.0 (braid bun) | https://static.makehumancommunity.org
+veg/dead_quiver_trunk/, veg/flower_gazania/, veg/shrub_04/ | Dead Quiver Trunk (dead trees in swamps), Flower Gazania, Shrub 04 | Poly Haven | CC0 1.0 | https://polyhaven.com/a/dead_quiver_trunk, https://polyhaven.com/a/flower_gazania, https://polyhaven.com/a/shrub_04
+weapons2/arming_sword, long_sword, bastard_sword, claymore (.glb) | Historical Swords Set (stood upright, steel and leather colours) | Clint Bellanger | CC-BY 3.0 | https://opengameart.org/content/historical-swords-set
+weapons2/bow.glb | Archery Set: bow (stood upright, wood colour) | yd | CC0 1.0 | https://opengameart.org/content/archery-set
+weapons2/spear.glb | Anglo-Saxon helmets and spears: spear 2 | Lotnik | CC-BY 3.0 | https://opengameart.org/content/anglo-saxons-helmets-and-spears
+weapons2/branch.glb | Dead Quiver Branch 01 (the club) | Poly Haven | CC0 1.0 | https://polyhaven.com/a/dead_quiver_branch_01
+armor/helm1-6.glb | Anglo-Saxon helmets (mirrored halves joined, textured; worn on the head bone, some tinted) | Lotnik | CC-BY 3.0 | https://opengameart.org/content/anglo-saxons-helmets-and-spears
+icons/items/*.png | Item icons cut from the owner's own icon sheets (tools/icon_cut.py, tools/icon_sheet_cut.py) | the game's owner | - | -
+creatures/skeleton/        | Skeleton Outlaw 3D Character (rigged, walk/run/attack/hit/death/idle; ASCII FBX imported by Godot, the textures set in data/creatures) | KevDev (Kevin Iglesias) | CC0 1.0 | https://opengameart.org/content/skeleton-outlaw-3d-character
+creatures/ghoul/           | Thin Zombie [Awake Zombie Asset] (rigged, 17 clips; exported from .blend with tools/blend_actions_glb.py, its texture set in data/creatures) | Rosswet Mobile | CC-BY 3.0 | https://opengameart.org/content/thin-zombie-awake-zombie-asset
+(wraith)                   | The wraith is the villagers' monk (MakeHuman, see npc/) drawn as a ghost (creatures/ghost.gdshader) | | |
+pond/lily_pads.glb         | Water lilies | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/birD7XV2A44
+pond/lily_flower.glb       | Nenuphar | Nicolas Comtois | CC-BY 3.0 | https://poly.pizza/m/7s3W1Ukbilm
+pond/cattail_a.glb, cattail_b.glb | Cattail (two) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/9uT74BMpRrl, https://poly.pizza/m/9vCk81sIPve
+veg/sakura_01/, veg/sakura_02/ | Cherry trees in blossom: Poly Haven's Island Tree 01 and 02 with their leaf cards turned pink (tools/blossom.py) | Poly Haven | CC0 1.0 | https://polyhaven.com/a/island_tree_01, https://polyhaven.com/a/island_tree_02
+graveyard/*.glb            | Halloween Bits: grave, gravestone, damaged grave, coffins, post lantern, iron fence (whole and damaged), fence gate, arch gate | Kay Lousberg (KayKit) | CC0 1.0 | https://poly.pizza/u/Kay%20Lousberg
+wreck/cart_broken.glb, wreck/cart.glb | Broken Cart, Cart | Quaternius | CC0 1.0 | https://poly.pizza/m/NBDHe8J7f9, https://poly.pizza/m/l7bDe7ak6j
+graveyard/church.glb       | Church (darkened in the game) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/6vzTphxL9w4
+props2/cooking_pot/cooking_pot.glb | Cooking pot on its fire: Poly Haven's Stone Fire Pit and Brass Pot 01 joined by tools/cooking_pot.py | Poly Haven (Brass Pot 01) | CC0 1.0 | https://polyhaven.com/a/brass_pot_01
+props2/garden_bed/garden_bed.glb | Garden bed: Poly Haven's Planter Box 02 made longer and filled with earth (Brown Mud 02) by tools/garden_bed.py | Poly Haven | CC0 1.0 | https://polyhaven.com/a/planter_box_02
+props2/workbench/workbench.glb | Workbench: Poly Haven's Wooden Table 01 raised, with Hand Plane No4, Handsaw Wood and Wooden Hammer 01 on it (tools/workbench.py) | Poly Haven | CC0 1.0 | https://polyhaven.com/models
+weapons2/torch_wooden.glb | Wooden Torch | Quaternius | CC0 1.0 | https://poly.pizza/m/pNsfJzhXiD (file: https://static.poly.pizza/e5d33174-f51a-4981-9cfc-67e70486cba2.glb)
+props2/forge/* (smelter, forge, ingot_copper, ingot_iron) | Built by tools/forge_props.py from: Anvil by shantoan (CC0, https://poly.pizza/m/SsEuXRyLhB), Gold Ingots by Quaternius (CC0, https://poly.pizza/m/3jRhAgbc6t), Poly Haven's Stone Fire Pit, Tree Stump 01, Cross Pein Hammer and Brown Mud 02 / armour metal photos | CC0 1.0 | see sources
+props2/defenses/* (palisade, spikes, watchtower) | Built by tools/defenses.py from Poly Haven's Dead Tree Trunk (scanned) | Poly Haven | CC0 1.0 | https://polyhaven.com/a/dead_tree_trunk
+mvk/*.gltf, mvk/textures/* | Village houses (cottage, townhouse, longhouse, inn, hall) put together from the Medieval Village MegaKit (free Standard version) by tools/mvk_houses.py; roof tile colours by tools/mvk_roofs.py | Quaternius | CC0 1.0 | https://quaternius.com/packs/medievalvillagemegakit.html (file: https://opengameart.org/content/medieval-village-megakit)
+statues/horse_statue_01, marble_bust_01, lion_head | Horse Statue 01 (the old statues, in our stone), Marble Bust 01, Lion Head | Poly Haven | CC0 1.0 | https://polyhaven.com/a/horse_statue_01, /a/marble_bust_01, /a/lion_head
+creatures/dinos/parasaurolophus.glb (no longer in the game: its skeleton and clips live on in sf/parasaur) | Parasaurolophus (animated; skin baked on with tools/bake_skin_glb.py + skin_into_glb.py: scales from TextureCan 'Artificial Alligator Leather' / 'Brown Alligator Leather Fabric' (CC0), the wasp's from ambientCG Leather038 (CC0)) | Quaternius | CC0 1.0 | https://quaternius.itch.io/animated-lowpoly-dinosaurs (poly.pizza file 47b9d0bd...)
+# From Sketchfab (CC Attribution: the authors named here; CC0 where it says so). Textures as published.
+creatures/sf/grey_wolf/ | Grey Wolf (put onto the Quaternius wolf's skeleton and clips by tools/rig_transfer.py) | all of life (Xfdfgd) | CC Attribution | https://sketchfab.com/3d-models/grey-wolf-6a9f281a9fb344f3a7b8bcab3c6f4c9a
+creatures/sf/stormjaw/ | Animated Tyrannosaurus Rex Dinosaur Running Loop | LasquetiSpice (LasquetiSpice) | CC Attribution | https://sketchfab.com/3d-models/animated-tyrannosaurus-rex-dinosaur-running-loop-38007d947ae74dea83988cb0b08ee053
+creatures/sf/rex_aa | Tyrannosaurus rex – Animated, Science-Based | Animal Animator (animalanimator), https://animalanimator.com/free-3d-animated-t-rex-reference/ | CC Attribution | https://sketchfab.com/3d-models/tyrannosaurus-rex-animated-science-based-3f39bdd3b5ee4e9494700c6addf51c23 (its eyes and the pink of its mouth darkened)
+creatures/sf/shadowclaw/ | PBR Velociraptor (Animated) | Ferocious Industries (ferociousindustries.matthias) | CC Attribution | https://sketchfab.com/3d-models/pbr-velociraptor-animated-8f1744af7b0847a2aabe3df90be802f0
+creatures/sf/frostclaw/ | Velociraptor | absol (absol_cg) | CC Attribution | https://sketchfab.com/3d-models/velociraptor-59910f5d62f74e558499c166738b0e6d
+creatures/sf/threehorn/ | TRICERA | seth the yutyrannus (slang107123456789) | CC Attribution | https://sketchfab.com/3d-models/tricera-6b0695ecb40a40dabd4f118ee4b729cd
+creatures/sf/emberback/ | STEGO | seth the yutyrannus (slang107123456789) | CC Attribution | https://sketchfab.com/3d-models/stego-b07eb05fa95c413bb928eb2ffbdc9523
+creatures/sf/bonehorn/ | Animated triceratops skeleton | Zacxophone (Zacxophone) | CC0 Public Domain | https://sketchfab.com/3d-models/animated-triceratops-skeleton-06cb55f941d94dc8b95ac46f92d89e7c
+# Village buildings from Sketchfab (CC Attribution), prepared by tools/prep_building_glb.py (joined, turned, sized; textures at 1024 px).
+buildings/sf/h1_timber/ | Medieval house | Generic Textures | Game ready | by__Rx (by__Rx) | CC Attribution | https://sketchfab.com/3d-models/medieval-house-generic-textures-game-ready-3eb9e3b600264e2f99100fc43619497e
+buildings/sf/h2_tavern/ | Medieval Tavern (2k vertices) - free game asset | Andy Woodhead (Andywoodhead) | CC Attribution | https://sketchfab.com/3d-models/medieval-tavern-2k-vertices-free-game-asset-a06dfdc919334bfc95de720ad98f4295
+buildings/sf/h3_stone/ | Medieval house | DoniTodorov (DoniTodorov) | CC Attribution | https://sketchfab.com/3d-models/medieval-house-a8ad9d2723444b1b8ac054c232e61f12
+buildings/sf/h4_set/ | Medieval Houses Asset | Uğur Yakışık (UgurYksk) | CC Attribution | https://sketchfab.com/3d-models/medieval-houses-asset-377413861d004cd6b33680a948904b51
+buildings/sf/h5_nord/ | Nord house | Linsort (Linsort) | CC Attribution | https://sketchfab.com/3d-models/nord-house-e86dd1bc858347f58d97330f258e0c9e
+buildings/sf/h6_longhouse/ | Nordic Longhouse | yonimantz (yonimantz09) | CC Attribution | https://sketchfab.com/3d-models/nordic-longhouse-66c0ad3b1b684f29b00a6cfaf17eee5a
+buildings/sf/h7_logcabin/ | Scandinavian Log Cabin | rivetech (rivetech) | CC Attribution | https://sketchfab.com/3d-models/scandinavian-log-cabin-e89718f746484189902162a91ae0b504
+buildings/sf/well/ | Well | FlukierJupiter (FlukierJupiter) | CC Attribution | https://sketchfab.com/3d-models/well-d8442bc92f224f0ebfa8446a1bca836d
+buildings/sf/mill/ | Medieval mill | eexaw (eexaw) | CC Attribution | https://sketchfab.com/3d-models/medieval-mill-080f516a0b6b402092c1314913341db8
+# Trees and plants from Sketchfab (CC Attribution), split into single plants by tools/split_glb.py (leaf alpha thickened so the leaves keep at a distance; textures 1024 px).
+veg/sf/t01_pine | Pine Tree | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/pine-tree-d45218a3fab349e5b1de040f29e7b6f9
+veg/sf/t02_spruce | Spruce | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/spruce-a50a5df3164246a5af97992cec33a143
+veg/sf/t04_oak | Oak tree | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/oak-tree-6468dd4d3eb240ef902b9057d9913606
+veg/sf/t05_oldtree | Old tree | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/old-tree-3cb4d59eb4844dc4802480e9ee53785e
+veg/sf/t06_fern | Fern | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/fern-38531afd86434987b1a0bf5968fe001f
+veg/sf/t08_conifer | Coniferous Forest Assets Pack | Dari (dariiiii) | CC Attribution | https://sketchfab.com/3d-models/coniferous-forest-assets-pack-240ce9cf0ad3474f809a59f9446e63cd
+veg/sf/t10_englishoak | 3 English Oak Set (Quercus Robur) *Updated | Yag1z (Yag1z) | CC Attribution | https://sketchfab.com/3d-models/3-english-oak-set-quercus-robur-updated-750fac732a8c453e9dd748f1396275fa
+veg/sf/t15_grass | Grass Bushes (game ready asset) | Aparicio Silva 3D (apariciosilva3D) | CC Attribution | https://sketchfab.com/3d-models/grass-bushes-game-ready-asset-aa1fa43af9bf4228adfddb54ea123ad1
+veg/sf/t16_ferngrass | fern grass 02 | POLYSCAN (POLYSCAN3D) | CC Attribution | https://sketchfab.com/3d-models/fern-grass-02-93d1f6a261e24b8394d0ea41cf985ef9
+veg/sf/t17_foliage | Some Foliage | soidev (soidev) | CC Attribution | https://sketchfab.com/3d-models/some-foliage-5e806681504a4642a16a59c057d34e8d
+# Props and stones from Sketchfab (CC Attribution), split into single pieces by tools/split_glb.py.
+props/sf/p01_stonepack | Stone Pack | ashkan.fancy (ashkan.fancy) | CC Attribution | https://sketchfab.com/3d-models/stone-pack-f3e0a67b9ca243b09119177649f21e17
+props/sf/p04_rockcliff | Rockcliff | DJMaesen (bumstrum) | CC Attribution | https://sketchfab.com/3d-models/rockcliff-3e3b2d1cfda0493da4e1ec150f046c41
+props/sf/p06_rockpack | Free Rock Assets Pack | JonhGillessen (JonhGillessen) | CC Attribution | https://sketchfab.com/3d-models/free-rock-assets-pack-227f976b7675401e978858ddcb7fc0b1
+props/sf/p11_cart | Medieval wooden cart | rakutin (rakutin) | CC Attribution | https://sketchfab.com/3d-models/medieval-wooden-cart-c4ee19920e9b45aaa6ebe37839b1ad2a
+props/sf/p12_cart2 | Medieval Cart | Peter Nox (Peter.Nox) | CC Attribution | https://sketchfab.com/3d-models/medieval-cart-5dedd347d77943729475486f0d1d05e8
+props/sf/p13_campfire | Campfire | Mandrake (mandrake_3d) | CC Attribution | https://sketchfab.com/3d-models/campfire-1f6834effb514d4c8a0fd34accb88251
+props/sf/p14_withefence | Withe Fence | adam127 (adam127) | CC Attribution | https://sketchfab.com/3d-models/withe-fence-4ce8036662944c239cd9be02d0b93f2d
+props/sf/p15_fence | Wooden fence Building Farm | Mehdi Shahsavan (ahmagh2e) | CC Attribution | https://sketchfab.com/3d-models/wooden-fence-building-farm-3a1e2a4bcbcf4a66a465e34e8ac5fb8f
+weapons2/sf/round_shield.glb | Viking Shield Set | nofaced3d (nofaced3d) | CC Attribution | https://sketchfab.com/3d-models/viking-shield-set-29583fd8c95e40658ef90117158bf0e6
+weapons2/sf/viking_axe.glb | Viking Axe | re1monsen (re1monsen) | CC Attribution | https://sketchfab.com/3d-models/viking-axe-e167efcb7a01479babb99a2997878211
+weapons2/sf/viking_sword.glb | Viking Sword (Game Model) | Michael Makivic (makivic) | CC Attribution | https://sketchfab.com/3d-models/viking-sword-game-model-a05d0bd73e9e4508b873ffd7b6a6238d
+props/sf/p20_fayre | Medieval Fayre - free game assets | Andy Woodhead (Andywoodhead) | CC Attribution | https://sketchfab.com/3d-models/medieval-fayre-free-game-assets-595624e5bd7543fe968bd8b2e3280196
+props/sf/p21_logpile | Log pile (game ready asset) | Aparicio Silva 3D (apariciosilva3D) | CC Attribution | https://sketchfab.com/3d-models/log-pile-game-ready-asset-0bad9fd158ab4cc187857609f710a440
+props/sf/p22_board | Notice board low-poly | Viktor_ (Viktor.Zhuravlev) | CC Attribution | https://sketchfab.com/3d-models/notice-board-low-poly-c7253f06bb8c49b0afcd60a509a8240c
+# Animals from Sketchfab (CC Attribution), textures as they came.
+creatures/sf/elk | Realistic Animated Elk 3D Model | WildMesh 3D (WildMesh_3D) | CC Attribution | https://sketchfab.com/3d-models/realistic-animated-elk-3d-model-787834f9caa2474d9f1814b807c072d7
+creatures/sf/bear | Realistic Animated Bear 3D Model | WildMesh 3D (WildMesh_3D) | CC Attribution | https://sketchfab.com/3d-models/realistic-animated-bear-3d-model-bffc3c87d2d148ff8533e1cc8a11c9f1
+# Skeleton from Sketchfab (CC Attribution-ShareAlike: this model, as changed here (textures smaller), is shared under the same licence).
+creatures/sf/skeleton | Skeleton - low tier enemy | CommunicationNode (Starven38) | CC Attribution-ShareAlike | https://sketchfab.com/3d-models/skeleton-low-tier-enemy-412e0e9990d5464bae1173972a4fa38b
+# Golems from Sketchfab (CC Attribution); their own clip left out, they move with the UAL clips (anims/) retargeted onto their skeletons (bone_map.tres in their folders).
+creatures/sf/mutant_golem | Mutant Golem | Vasian-Digital3D (Vasian-Digital3D) | CC Attribution | https://sketchfab.com/3d-models/mutant-golem-a69cb526305b4a5b91c2e63901972346
+creatures/sf/rock_golem | Character Free Golem Rock By Oscar Creativo | OSCAR CREATIVO (oscar_creativo) | CC Attribution | https://sketchfab.com/3d-models/character-free-golem-rock-by-oscar-creativo-9383d3630e2945c5bdac5f7063308037
+# The Crestcaller: a sculpted parasaurolophus from Sketchfab (CC Attribution) put onto the Quaternius parasaurolophus' skeleton and clips (CC0, creatures/dinos/parasaurolophus.glb) by tools/rig_transfer.py.
+creatures/sf/parasaur | Parasaurolophus Walkeri | DanielWalsh (IagoMendez) | CC Attribution | https://sketchfab.com/3d-models/parasaurolophus-walkeri-e4a6acc4cb50404c9f13d83c634175e5
+# More dinosaurs and beasts of the ice from Sketchfab (CC Attribution), textures at most 1024 px.
+creatures/sf/pachy | PBR Pachycephalasaurus (Animated) | Ferocious Industries (ferociousindustries.matthias) | CC Attribution | https://sketchfab.com/3d-models/pbr-pachycephalasaurus-animated-6eea5cee4afa4730bf75c6329a43e56d
+creatures/sf/sauropelta | Animated Sauropelta (Free) | Anees Animates (AneesAnimates) | CC Attribution | https://sketchfab.com/3d-models/animated-sauropelta-free-c6373f12f3954facb8d5fe48055c9161 (its own rig and walk; the ankylosaurus' place in the game)
+creatures/sf/spino | Spinosaurus | Dinonerd466733 (tb4858) | CC Attribution | https://sketchfab.com/3d-models/spinosaurus-27b438587952486c9c9fdf0a2df8a3e9
+creatures/sf/ptera | Pteranodon (reuploaded and retextured) | seth the yutyrannus (slang107123456789) | CC Attribution | https://sketchfab.com/3d-models/pteranodon-reuploaded-and-retextured-d92f6d447636434a8fa250e18de5f9fb
+creatures/sf/mammoth | MAMMOTH | seth the yutyrannus (slang107123456789) | CC Attribution | https://sketchfab.com/3d-models/mammoth-5e0a1d6bb8a74c0f906bafa34cffa0c5
+creatures/sf/sabre | SABRE | seth the yutyrannus (slang107123456789) | CC Attribution | https://sketchfab.com/3d-models/sabre-2610092060b24576a85e6cfaa558dd39
+props/bola.glb | Bola, put together from three stones of Rock Moss Set 02 (Poly Haven, Kless Gyzen, CC0 1.0) and cords with the rope texture of the Well (FlukierJupiter, CC Attribution, https://sketchfab.com/3d-models/well-d8442bc92f224f0ebfa8446a1bca836d)
+# The tropics' plants from Sketchfab (CC Attribution), split into one plant a file (tools/split_glb.py), textures at most 1024 px.
+veg/tr/palm_coconut | Coconut Palm | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/coconut-palm-26e787f2ff2e4c0fb004c3b0210805a3
+veg/tr/palm_tall_a-c | Palm Tree Pack LOWPOLY | sixonetwo (evan4129) | CC Attribution | https://sketchfab.com/3d-models/palm-tree-pack-lowpoly-fd439b0f82c34497aabb21c68ad2fb34
+veg/tr/palm_small_a-c, banana_b-c, monstera_b-d, tropical_leafy, fern_a-f | Tropical Plants Pack M02P | MozzarellaARC (mozzarellaARC) | CC Attribution | https://sketchfab.com/3d-models/tropical-plants-pack-m02p-2f093afb792742438f0f7ba7eaab90f0
+veg/tr/banana_a | Banana Plant | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25
+veg/tr/jungle_tree | Jungle Tree | kobaltsecond6c7d6150917a4267 (kobaltsecond6c7d6150917a4267) | CC Attribution | https://sketchfab.com/3d-models/jungle-tree-46f83ec5f6c04abf9d509c1070f67d1e
+veg/tr/tropical_bush | Tropical Plant 2 | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/tropical-plant-2-e5afe9e21dde4b11a951b7c8a286e56c
+veg/tr/monstera_a | Tropical Plant monstera deliciosa | evolveduk (evolveduk) | CC Attribution | https://sketchfab.com/3d-models/tropical-plant-monstera-deliciosa-2fa12ba0af5442c9af8f9bead1a7d020
+veg/tr/taro | Taro | The_Structure_World (The_Structure_World) | CC Attribution | https://sketchfab.com/3d-models/taro-3c9390ddb8c04387afa22241ada26a7b
+props/banana.glb | Banana (Game Ready / 2K PBR) | Meerschaum Digital (meerschaumdigital) | CC Attribution | https://sketchfab.com/3d-models/banana-game-ready-2k-pbr-55180008229841a9a6af3a35528ccdc6
+creatures/sf/megalodon | Great White Shark | Mateus Schwaab (Mehrus) | CC Attribution | https://sketchfab.com/3d-models/great-white-shark-e4f107a6d87b424fb165aba9a53d0665 (made a megalodon in the game: scaled up, darkened)
+props/meat_tbone.glb | Raw T-Bone Meat (game asset ready) | Aparicio Silva 3D (apariciosilva3D) | CC Attribution | https://sketchfab.com/3d-models/raw-t-bone-meat-game-asset-ready-87208f0bf9e34e5a94f90324db907a1a (raw meat lying on the ground; darkened for cooked meat)
+props2/raft/raft.glb | A raft: logs cut from Poly Haven's Dead Tree Trunk, with its Wooden Crate 01 (tools/raft.py) | Rob Tuytel, Poly Haven | CC0 1.0 | https://polyhaven.com/a/dead_tree_trunk
+sea/kelp_a.glb, kelp_b.glb, kelp_c.glb, kelp_frond.glb | Giant kelp: a blade and the whole frond cut out of a herbarium sheet of Macrocystis integrifolia, put on a stipe in the round and on crossed cards (tools/seaweed.py) | YVC Biology Department | Public Domain Mark 1.0 | https://commons.wikimedia.org/wiki/File:Giant_Kelp_(50668592308).jpg
+sea/oarweed.glb | Oarweed: Laminaria flexicaulis, a phototype (plate 7) from P. Hariot, Atlas des algues marines les plus répandues des côtes de France (1892), cut out, coloured, on crossed cards (tools/seaweed.py) | Paul Hariot / Bellotti | Public domain | https://commons.wikimedia.org/wiki/File:Atlas_des_algues_marines_les_plus_répandues_des_côtes_de_France_BHL42077101.jpg
+props2/dutch_ship/* | Dutch Ship Medium (Poly Haven, 2k glTF) | James Ray Cock, Rico Cilliers, Nicolò Zubbini | CC0 1.0 | https://polyhaven.com/a/dutch_ship_medium
+props2/lambis_shell/* | Lambis Shell (Poly Haven, 1k glTF): the conch | Kuutti Siitonen | CC0 1.0 | https://polyhaven.com/a/lambis_shell
+creatures/sf/anglerfish | Weird deepsea anglerfish | RickStikkelorum (ricksticky) | CC Attribution | https://sketchfab.com/3d-models/weird-deepsea-anglerfish-3085eefe0bb348d89902cd51e7e91f05 (darkened)
+creatures/sf/crocodile | Crocodile | planeta-elefante | CC Attribution | https://sketchfab.com/3d-models/crocodile-172fe452ff70488191ba92779e5f4c31
+creatures/sf/penguin | African penguin (Spheniscus demersus) Low poly | Major (majorgalah) | CC Attribution | https://sketchfab.com/3d-models/african-penguin-spheniscus-demersus-low-poly-9e59070815fe451d93398e2ebdb9bb92
+sea/coral_acropora_cervicornis.glb | Acropora cervicornis (3D scan of a museum specimen; simplified and stood on its base by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/coral_acropora_palmerae.glb | Acropora palmerae (3D scan of a museum specimen; simplified and stood on its base by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/coral_agaricia_lamarcki.glb | Agaricia lamarcki (3D scan of a museum specimen; simplified and stood on its base by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/coral_diploria_labyrinthiformis.glb | Diploria labyrinthiformis (3D scan of a museum specimen; simplified and stood on its base by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/coral_meandrina_meandrites.glb | Meandrina meandrites (3D scan of a museum specimen; simplified and stood on its base by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/coral_pavona_cactus.glb | Pavona cactus (3D scan of a museum specimen; simplified and stood on its base by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/coral_pocillopora_meandrina.glb | Pocillopora meandrina (3D scan of a museum specimen; simplified and stood on its base by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/coral_porites_compressa_divaricans.glb | Porites compressa divaricans (3D scan of a museum specimen; simplified and stood on its base by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/clam_tridacna.glb | Tridacna (Flodacna) squamosa, a fluted giant clam (3D scan of a museum specimen; simplified by tools/coral/prep.mjs) | Smithsonian National Museum of Natural History, Invertebrate Zoology | CC0 1.0 (Smithsonian Open Access) | https://3d.si.edu
+sea/pearl.glb | a sphere, made by tools/pearl.py | this project | CC0 1.0 | -
+creatures/sf/cragle | Cragle (a beast between a griffin and a hippogriff; its walk, strike and flight are worked out in the game: creatures/made_clips.gd) | ChamberSu (chambersu1996) | CC Attribution 4.0 | https://sketchfab.com/3d-models/cragle-595defc6c81e40ddbca435b78e0ae9f7
+magic/crystal.glb          | Crystal | Quaternius | CC0 1.0 | https://poly.pizza/m/nBlnK8G6xw (file: https://static.poly.pizza/3b886302-8856-461c-9472-dc34459a21de.glb)
+magic/big_crystal.glb      | Big Crystal | Quaternius | CC0 1.0 | https://poly.pizza/m/pf5lzmgr2J (file: https://static.poly.pizza/f2bbae6a-f84c-493e-8a39-7498e90fbd49.glb)
+props2/portal_frame/*      | Ancient portal frame (its own portal surface hidden: the game's whirl drawn there) | losdayver | CC-BY 4.0 | https://sketchfab.com/3d-models/ancient-portal-frame-934bbd85eb4041128a1fa4cde8ac0ea9
+farm/egg.glb | Chicken Egg | sirkitree | CC-BY 3.0 | https://poly.pizza/m/0ylMw3Mzedx
+farm/milk.glb | Jug of milk | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/2CrZCyeieXI
+farm/wool.glb | Yarn Ball v2 | sirkitree | CC-BY 3.0 | https://poly.pizza/m/0kSphuYy8Or
+farm/trough.glb | Feeding trough | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/8yBTH_Bwfnn
+fish/perch.glb | Fish | Quaternius | CC0 1.0 | https://poly.pizza/m/BEcU9rjiAq
+fish/mackerel.glb | Fish | Quaternius | CC0 1.0 | https://poly.pizza/m/XWl86YFtpF
+fish/snapper.glb | Fish | Quaternius | CC0 1.0 | https://poly.pizza/m/Ymu8ftrmuT
+fish/trout.glb | Trout | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/2W2sKWYvk8k
+fish/pufferfish.glb | Blowfish | jeremy | CC-BY 3.0 | https://poly.pizza/m/8DXeKkgTS_s
+fish/kingfish.glb | Kingfish | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/e_Lkl7E-Tc8
+fish/fishing_rod.glb | Fishing Rod | Quaternius | CC0 1.0 | https://poly.pizza/m/0YAR0Lg58p
+flags/banner.glb | Banner | Quaternius | CC0 1.0 | https://poly.pizza/m/svYG8KZxjq
+
+pond/mallard.glb | Mallard duck | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/frSLi6b6Vid
+birds/bird_flying.glb | Flying seagull (its wings set beating and its colour changed in bird_flap.gdshader: crows and geese in flight) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/6Tpj_vcWP3f (file: https://static.poly.pizza/ee7ad6b3-ebdc-4494-ba1e-8b6190004df5.glb)
+props/archery_target.glb | Target | Quaternius | CC0 1.0 | https://poly.pizza/m/Ev3BbukDFS (file: https://static.poly.pizza/8f7e6fa9-f9d8-4142-94e2-04649b791869.glb)
+nature/mushroom_tex.glb    | Mushroom (UV-mapped: its cap from above with a photo of a fly agaric cap, its stem round with a photo of a stem; textures in the file) | Quaternius; photos Kate Manning (iNaturalist) and Bernard Spragg (Flickr), Wikimedia Commons | CC0 1.0 | https://poly.pizza/m/db1tjMhmiA ; https://commons.wikimedia.org/wiki/File:Amanita_muscaria_166184268.jpg ; https://commons.wikimedia.org/wiki/File:Amanita_muscaria._(Fly_Agaric)_(32830552834).jpg
+props/fur_rug.glb          | Fur rug: a hide-shaped cut of "Fabric 084" (fur), coloured brown, on a slightly raised plane (Blender) | ambientCG | CC0 1.0 | https://ambientcg.com/view?id=Fabric084
+weapons2/staffs/staff_apprentice.glb | "Wooden staff" (stood upright, 1.75 m, simplified, crystal lit) | ParcoFolgore | CC-BY 4.0 | https://sketchfab.com/3d-models/wooden-staff-78f89691b9f94381860aa6a123716174
+weapons2/staffs/staff_mushroom.glb | "Mushroom Staff" (its base variant, stood upright, 1.75 m) | Hendrik Ogg | CC-BY 4.0 | https://sketchfab.com/3d-models/mushroom-staff-9288bcf3acc94ebdb050d4769541198d
+weapons2/staffs/staff_sorcerer.glb | "sorcerer's staff" (stood upright, 1.75 m, textures 1024) | captanpro111 | CC-BY 4.0 | https://sketchfab.com/3d-models/sorcerers-staff-6d308c44ee6e48b6bcd77c0382108387
+weapons2/staffs/staff_sickle.glb | "Dark magic Sickle staff - WoW Inspired weapon." (stood upright, 1.75 m, textures 1024; tools/prep_staff_glb.py) | Jonathan_van_Baggem | CC-BY 4.0 | https://sketchfab.com/3d-models/dark-magic-sickle-staff-wow-inspired-weapon-9c0adff6c73d45128a1bf017ec07ad65
+weapons2/staffs/staff_druid.glb | "Stylized Wood Staff" (stood upright, 1.75 m, textures 1024; tools/prep_staff_glb.py) | Manuela Reis | CC-BY 4.0 | https://sketchfab.com/3d-models/stylized-wood-staff-be964c8b493041cab15b449c9f966c25
+weapons2/staffs/staff_resonance.glb | "Arcane staff of Resonance - WOW inspired weapon" (stood upright, 1.75 m, textures 1024; tools/prep_staff_glb.py) | Johan Pindeville | CC-BY 4.0 | https://sketchfab.com/3d-models/arcane-staff-of-resonance-wow-inspired-weapon-b2a8d6386cbd47939acadb94f637872a
+weapons2/staffs/staff_monarch.glb | "Mystic Monarch - WeaponCraft" (stood upright, 1.75 m, textures 1024; tools/prep_staff_glb.py) | Julija_Prysmantaite | CC-BY 4.0 | https://sketchfab.com/3d-models/mystic-monarch-weaponcraft-5e27812474594921a9f108ba866891a7
+weapons2/staffs/staff_verdant.glb | "Mage Staff (game ready asset)" (stood upright, 1.75 m, textures 1024; tools/prep_staff_glb.py) | Pixel Life | CC-BY 4.0 | https://sketchfab.com/3d-models/mage-staff-game-ready-asset-e69f6628ec6242b880c893b9da0b9d6c
+creatures/sf/hell_drake/hell_drake.glb | "Hell Drake" (its normal and roughness maps made smaller: tools/glb/shrink_images.py; its teeth and the pale fill round them painted the black of its horns) - the Warden of the Star's Heart | Byuuru | CC Attribution 4.0 | https://sketchfab.com/3d-models/hell-drake-c8505007238d44bcb575c7763307a570
+(Fires: res://Vefects/Free Fire VFX, Vefects' Free Fire VFX for Godot, free to use in the game under its own LICENSE.txt: not CC; it may not be put in a public repository or shared as assets.)
+(The mage's arcane shield: addons/nojoule-energy-shield, "Interactive Energy Shield" by Julian Rogawski (nojoule), MIT, https://github.com/nojoule/energy-shield; its licence in addons/nojoule-energy-shield/LICENSE.)
+props2/shovel/shovel.glb | Shovel ("shovel_model") | jameswhite (OpenGameArt) | CC0 1.0 | https://opengameart.org/content/shovel | converted from .obj with tools/glb/obj2glb.py (turned end over end, 1.35 m long)
+food/*.glb, food/Textures/colormap.png | Food Kit 2.0: pan-stew (fisherman's stew), egg-cooked (omelette), bowl-cereal (porridge, gruel), bowl-soup (herbal broth), salad, meat-ribs (hunter's roast), turkey (feast platter), pudding (custard) | Kenney | CC0 1.0 | https://kenney.nl/assets/food-kit
+
+insects/butterfly.glb | Butterfly (its wings set beating and some turned yellow, blue or pale in butterfly.gdshader: the meadows' butterflies) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/e9NAQQrCbLu (file: https://static.poly.pizza/f4173d1a-1694-4f86-b1f9-429cbb3542f6.glb)
+insects/butterfly_painted.glb | Beautiful Butterfly (as above) | Cindy Flower | CC-BY 3.0 | https://poly.pizza/m/5ncO6di-KpV (file: https://static.poly.pizza/693d3747-61ef-4327-9c1a-9c3671e18514.glb)
+fish/reef/yellow_tang.glb | Zebrasoma flavescens: cut from an old colour plate (Jordan & Evermann, 1905, or the U.S. Fish Commission's bulletins; FMIB) and made a body in the round from its outline by tools/reef_fish.py (the plate in tools/reef_fish_src) | Freshwater and Marine Image Bank (University of Washington) via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:FMIB_42653_Zebrasoma_flavescens_(Bennett)_Laipala.jpeg
+fish/reef/ornate_butterflyfish.glb | Chaetodon ornatissimus: cut from an old colour plate (Jordan & Evermann, 1905, or the U.S. Fish Commission's bulletins; FMIB) and made a body in the round from its outline by tools/reef_fish.py (the plate in tools/reef_fish_src) | Freshwater and Marine Image Bank (University of Washington) via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:FMIB_42647_Chaetodon_ornatissimus_Solander_Kikakapu.jpeg
+fish/reef/fourspot_butterflyfish.glb | Chaetodon quadrimaculatus: cut from an old colour plate (Jordan & Evermann, 1905, or the U.S. Fish Commission's bulletins; FMIB) and made a body in the round from its outline by tools/reef_fish.py (the plate in tools/reef_fish_src) | Freshwater and Marine Image Bank (University of Washington) via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:FMIB_42643_Chaetodon_quadrimaculatus_Gray.jpeg
+fish/reef/achilles_tang.glb | Acanthurus achilles: cut from an old colour plate (Jordan & Evermann, 1905, or the U.S. Fish Commission's bulletins; FMIB) and made a body in the round from its outline by tools/reef_fish.py (the plate in tools/reef_fish_src) | Freshwater and Marine Image Bank (University of Washington) via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:FMIB_42652_Teuthis_achilles_(Shaw).jpeg
+fish/reef/rock_beauty.glb | Holacanthus tricolor: cut from an old colour plate (Jordan & Evermann, 1905, or the U.S. Fish Commission's bulletins; FMIB) and made a body in the round from its outline by tools/reef_fish.py (the plate in tools/reef_fish_src) | Freshwater and Marine Image Bank (University of Washington) via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:FMIB_38173_Holacanthus_tricolor_(Bloch)_Rock_Beauty;_Palmoneta.jpeg
+fish/reef/queen_angelfish.glb | Holacanthus ciliaris: cut from an old colour plate (Jordan & Evermann, 1905, or the U.S. Fish Commission's bulletins; FMIB) and made a body in the round from its outline by tools/reef_fish.py (the plate in tools/reef_fish_src) | Freshwater and Marine Image Bank (University of Washington) via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:FMIB_38167_Angelichthys_ciliaris_(Linnaeus)_Blue_Angel-Fish;_Mariposa.jpeg
+fish/reef/moorish_idol.glb | Zanclus cornutus: cut from an old colour plate (Jordan & Evermann, 1905, or the U.S. Fish Commission's bulletins; FMIB) and made a body in the round from its outline by tools/reef_fish.py (the plate in tools/reef_fish_src) | Freshwater and Marine Image Bank (University of Washington) via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:FMIB_42651_Zanclus_canescens_(Linnaeus)_Kihikihi.jpeg
+fish/reef/milletseed_butterflyfish.glb | Chaetodon miliaris: cut from an old colour plate (Jordan & Evermann, 1905, or the U.S. Fish Commission's bulletins; FMIB) and made a body in the round from its outline by tools/reef_fish.py (the plate in tools/reef_fish_src) | Freshwater and Marine Image Bank (University of Washington) via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:FMIB_42642_Chaetodon_miliaris_Quoy_%26_Gaimard.jpeg
+sea/starfish_white.glb, starfish_red.glb, starfish_teal.glb | Starfish (the three cut apart, each on its own: tools/sea_floor.py) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/6H-0K9IEr56 (file: https://static.poly.pizza/c9c1bc97-d76e-4e87-bd3a-87ab44b78aac.glb)
+sea/conch.glb, sea/scallop.glb | Seashell (its conch, laid on its side, and its scallop cut apart: tools/sea_floor.py) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/5ovn4mnRejL (file: https://static.poly.pizza/8c6c9226-c174-4ae4-b766-65a7a418cfee.glb)
+sea/sand_dollar.glb | Sand dollar (centred, on the ground: tools/sea_floor.py) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/5Hl_QP-zQcg (file: https://static.poly.pizza/fc60ea21-9f88-4049-bd1f-82dfe96b5d3a.glb)
+sea/sea_urchin.glb | Sea Urchin (centred, on the ground: tools/sea_floor.py) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/f4iwEhEP3-d (file: https://static.poly.pizza/aac25f73-615e-4c08-bc5b-7d8fb291d359.glb)
+
+# The second Sketchfab set (CC Attribution), downloaded in their authors' own formats and made .glb by
+# tools/source_to_glb.py (textures at most 1024 px, then tools/glb/shrink_images.py), sized and stood
+# up by tools/prep_building_glb.py or split into single props by tools/split_glb.py (props/sf2/q_*).
+props/sf2/q_runes_0-2       | Runes | OliverMatheGames | CC Attribution | https://sketchfab.com/3d-models/runes-3c5083bf3c1542bea827e32e931717d9
+props/sf2/q_forest_skull    | Forest Skull | FletchTech | CC Attribution | https://sketchfab.com/3d-models/forest-skull-ce4d33f9b9a3440f97aeec7ed9293b79
+props/sf2/q_low_wall        | Low Wall | slls666 | CC Attribution | https://sketchfab.com/3d-models/low-wall-f4a349e24a104118838510736291bb02
+props/sf2/q_market_*        | Medieval Market Asset Pack | vmatthew | CC Attribution | https://sketchfab.com/3d-models/medieval-market-asset-pack-006ffc4ac5f34a1782f567b07e6605f2
+props/sf2/q_stall_a         | Medieval Market Stall Asset 4/4 | Uğur Yakışık (UgurYksk) | CC Attribution | https://sketchfab.com/3d-models/medieval-market-stall-asset-44-cb20f7fb78f84347a1bb3b72403c9944
+props/sf2/q_stall_b         | Medieval Market Stall Assets 3/4 | Uğur Yakışık (UgurYksk) | CC Attribution | https://sketchfab.com/3d-models/medieval-market-stall-assets-34-15bcb394d60e4e12991ccad82bb8214a
+props/sf2/q_windmill        | Windmill | KaramellGlass (BlueHour) | CC Attribution | https://sketchfab.com/3d-models/windmill-92f751dab03e4a2792348a21b3673ec1
+props/sf2/q_cart            | Medieval wooden cart | rakutin | CC Attribution | https://sketchfab.com/3d-models/medieval-wooden-cart-c64c942f09a14d15bb4440a9f75a0d9f
+props/sf2/q_tavern_sign     | Medieval tavern sign | AAA (BitoRaccoon) | CC Attribution | https://sketchfab.com/3d-models/medieval-tavern-sign-e5978b8f3ca047a387d5978911836527
+props/sf2/q_pier            | Simple Wooden Pier or Dock | Jungle Jim (jungle_jim) | CC Attribution | https://sketchfab.com/3d-models/simple-wooden-pier-or-dock-5bf117cb734a46559d10971c3098165c
+props/sf2/q_coop            | Chicken Coop (Free) | wolfgar74 | CC Attribution | https://sketchfab.com/3d-models/chicken-coop-free-360923e446994fe8a3db68e016cc57b1
+props/sf2/q_outhouse        | Outhouse | Strifey7 | CC Attribution | https://sketchfab.com/3d-models/outhouse-545355086dbb4b789a9cfe09d0ad5efe
+props/sf2/q_tavern_*        | Medieval Tavern Asset Pack | FireWolf (MatthewTheoblad) | CC Attribution | https://sketchfab.com/3d-models/medieval-tavern-asset-pack-95da3564dbd0489d9854ae89a7a51752
+props/sf2/q_bed             | Wooden Bed | FlukierJupiter | CC Attribution | https://sketchfab.com/3d-models/wooden-bed-d87c066434b44927b6e864ee354d4f46
+props/sf2/q_anvil           | Asset02 Medieval Anvil | Margot D. (Winterll) | CC Attribution | https://sketchfab.com/3d-models/asset02-medieval-anvil-f6123f83e46345ccac727e35d91392ee
+props/sf2/q_smith_*         | Asset Pack - Blacksmith Equipment | Mike Farrant (MikeFarrant) | CC Attribution | https://sketchfab.com/3d-models/asset-pack-blacksmith-equipment-0f358eaab21d4e70836ad855de34c423
+props/sf2/q_dummy           | Medieval Combat Dummy | CaptainHC | CC Attribution | https://sketchfab.com/3d-models/medieval-combat-dummy-0b3ab64360374a0e9ee3a5923c437995
+props/sf2/q_canopy_bed      | Cabana Bed | local.yany | CC Attribution | https://sketchfab.com/3d-models/cabana-bed-88da32393ae74474921614852384e287
+
+# The dark forest set from Sketchfab (CC Attribution), made .glb by tools/source_to_glb.py, sized by tools/prep_building_glb.py or split by tools/split_glb.py, the heaviest decimated (tools/decimate_glb.py), textures shrunk (props/hw/h_*).
+props/hw/h_root            | Tree Root Tentacle | Alice Newhouse | CC Attribution | https://sketchfab.com/3d-models/none-bf044450f89f409d973e9e8c770f51ee
+props/hw/h_stump           | Twisted birch | John Fino (tauricity) | CC Attribution | https://sketchfab.com/3d-models/none-6fdbf160d2ee4e058da7b16d4443f33c
+props/hw/h_mush_pink       | mushroom | anyaachan | CC Attribution | https://sketchfab.com/3d-models/none-9d6b66aba431493097f289a6e42f3614
+props/hw/h_mush_blue       | Glowing Mushroom | rabbiturnal | CC Attribution | https://sketchfab.com/3d-models/none-cfc2172e2c414b708d8eadcd38d27b0c
+props/hw/h_mush_teal       | Glowing Mushroom | Meleagors | CC Attribution | https://sketchfab.com/3d-models/none-3307733b41c2477e8ec5c854939fbbd6
+props/hw/h_mush_dark       | Glowing Mushroom | Jakob_Forseth | CC Attribution | https://sketchfab.com/3d-models/none-4d69b432b067413d9d7bac74f02155c0
+props/hw/h_pumpkin         | Pumpkin | Meerschaum Digital | CC Attribution | https://sketchfab.com/3d-models/none-f7b60a469d1b4d7da916b463b882828d
+props/hw/h_pumpkin_small   | A Small Orange Pumpkin With Patches一个带斑块的小橙色南瓜 | lisenhao | CC Attribution | https://sketchfab.com/3d-models/none-a50b73e9d9d34d3a914a74ffd9a55cc6
+props/hw/h_scarecrow       | Creepy Scarecrow – Horror Stylized | Purple.Point | CC Attribution | https://sketchfab.com/3d-models/none-7e2c4f8cef9e4cb682dbd265d7641dea
+props/hw/h_grave_0-4       | gravestone pack | Tardis121 | CC Attribution | https://sketchfab.com/3d-models/none-915174119a454fa7b2573a9e3bddac8b
+props/hw/h_obelisk         | Tombstone | Merle Palk | CC Attribution | https://sketchfab.com/3d-models/none-ca7cf29ead5c474580d42b69b5b20af2
+props/hw/h_angel           | Tombstone Familie Laurenz | 3dhdscan | CC Attribution | https://sketchfab.com/3d-models/none-805187f02f8e424cb11b4f7c3a63a1c3
+props/hw/h_mausoleum       | Classicism Style Mausoleum - Graveyard Asset | Samuel F. Angrick-Johanns (Oneironauticus) | CC Attribution | https://sketchfab.com/3d-models/none-14b99da10a744c3e848a4bd56e84aa19
+props/hw/h_coffin_0        | Coffin | BloodTea | CC Attribution | https://sketchfab.com/3d-models/none-40f961bc1b6b423fadb406e3eff9f006
+props/hw/h_altar           | Stone Altar | TheoClarke | CC Attribution | https://sketchfab.com/3d-models/none-3d4f2edb18e4424cabb41b60aa160cb5
+props/hw/h_ruined_house    | Abandoned House | Sengchor | CC Attribution | https://sketchfab.com/3d-models/none-a0c01ce35a474545b805c0739806aace
+props/hw/h_haunted_house   | Rustic.𖣂.[❎].𖣂.Cabin_𖥧⋮♯.0.4.⋮𖥧 | -X-ScornGames | CC Attribution | https://sketchfab.com/3d-models/none-8366964eb5d047a7b31b5a19a064610a
+props/hw/h_gallows         | Gallows - 28 MB | Mehdi Shahsavan | CC Attribution | https://sketchfab.com/3d-models/none-8ec823c0cd7d49f19a39a55f3fdb0bab
+props/hw/h_cult_0          | Cultist Prop Kit | Spinnee | CC Attribution | https://sketchfab.com/3d-models/none-926fa85e9cd2406ebf7ad1d195231ad5
+props/hw/h_lantern         | Lantern | Mandrake | CC Attribution | https://sketchfab.com/3d-models/none-f0b0ea89f20b4f10bb583c449ae04d9c
+creatures/hw/pumpkin_knight/ (rigged; our clips put on it)| Halloween Pumpkin Lantern Knight | outcast945 | CC Attribution | https://sketchfab.com/3d-models/none-13b06d0843d94b179c1d9dc2c67e5ed4
+creatures/hw/banshee/ (rigged; our clips put on it)| Banshee | Vasian-Digital3D | CC Attribution | https://sketchfab.com/3d-models/none-690b8bb555fc4d20aba4e169c3220bb8
+creatures/hw/zombie/ (rigged; our clips put on it)| Zombie | DJMaesen | CC Attribution | https://sketchfab.com/3d-models/none-25c230a1e2f2462fa3de298fc8bca30a
+creatures/hw/shade/        | Death Star Asuirila Shadow Wraith | patromes | CC Attribution | https://sketchfab.com/3d-models/none-622cf16de38f4bc3afbf5c83870f96df
+npc/plague_doctor (its base cut off, our clips put on it)| Plague Doctor | BeardenInc | CC Attribution | https://sketchfab.com/3d-models/none-41f7a1dfd6984135b876f334908e3ca4
+props/hw/h_candles (three of its candles, their flames left out)| Candles | thegraphicsgeek | CC Attribution | https://sketchfab.com/3d-models/none-92bb9f59fd9046b1beb9dca6b21489e2
+birds/crow_rigged (its clips: looking round, pecking)| Crow | Alexei Ostapenko | CC Attribution | https://sketchfab.com/3d-models/none-d5a9b0df4da3493688b63ce42c8a83e2
+creatures/hw/black_widow/ (its crawl; scaled to metres)| Black widow (Animated, downloadable) | Andrey | CC Attribution | https://sketchfab.com/3d-models/none-2429ae17b56241cd9c24a954b77443e2
+# Shields made by tools/make_round_shield.py from photographs of real shields:
+weapons2/shields/iron_shield.glb | Round shield of the City of Nuremberg, 1590 (photograph "1590 Rundschild Stadt Nürnberg anagoria.JPG") | Anagoria (Wikimedia Commons) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:1590_Rundschild_Stadt_N%C3%BCrnberg_anagoria.JPG
+weapons2/shields/bronze_shield.glb | Highland Targe, Scotland, 18th century (The Metropolitan Museum of Art, Open Access; "Highland Targe MET DT3996.jpg" on Wikimedia Commons) | The Metropolitan Museum of Art | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Highland_Targe_MET_DT3996.jpg
+weapons2/shields/gilded_shield.glb | Rondache (Round Shield), Italy, Milan, c. 1570 (1916.1504) | The Cleveland Museum of Art | CC0 1.0 | https://www.clevelandart.org/art/1916.1504
+props/xmas/xmas_tree (decimated by tools/xmas_tree.py, its needles kept) | XMas Tree | anybody | CC Attribution | https://sketchfab.com/3d-models/none-97a40736d2e149e5b0af1e856abb00d3
+veg/sf/snow_spruce (decimated by tools/xmas_tree.py) | Christmas Tree | Marc Sawyer (whitewashstudio) | CC Attribution | https://sketchfab.com/3d-models/none-037e1ac7f30543d1b0f2635b1d1e2e1a
+insects/bat (its bind pose, by tools/pose_to_static.py) | Bat Animation Fly | Zinaida.Kovrova | CC Attribution | https://sketchfab.com/3d-models/none-f72642a034744cf5966f29a85eba4d05
+insects/glow_butterfly_blue (its bind pose, by tools/pose_to_static.py) | Animated Butterfly | Artistic_side (leorehman333) | CC Attribution | https://sketchfab.com/3d-models/none-d4fbcbaab845402999f30c5aa75851e6
+insects/glow_butterfly_fae (one pose of its flight, by tools/pose_to_static.py) | Fantasy Butterfly Animation | lalune (lunequinox) | CC Attribution | https://sketchfab.com/3d-models/none-0f24b085e8654e4db09c2fe681a79e3f
+# Creatures cut into clips by tools/cut_clips.py (pieces of one long clip, or their own clips renamed):
+creatures/sf/forest_dragon (Jade Dragon, a boss) | Magic Forest Dragon | LivindorCreation | CC Attribution | https://sketchfab.com/3d-models/magic-forest-dragon-9e1bcd17aa0f441fbf204fdfc7b8d8f7
+creatures/sf/bone_dragon (Bone Wyrm, a boss) | Skeleton Dragon | LivindorCreation | CC Attribution | https://sketchfab.com/3d-models/skeleton-dragon-0ae92a30d2c242069acd61ed432f6c32
+creatures/sf/arachne (Arachne, a boss) | Mythcreature round 4 - 3D Editor (with Sound) | Carl Damy (Escou) | CC Attribution | https://sketchfab.com/3d-models/mythcreature-round-4-3d-editor-with-sound-571ef25a0bcd4972bcb941098edc85b4
+creatures/sf/fire_dragon (Cinder Wyrm, a boss; decimated) | fire dragon | chengzijieczj | CC Attribution | https://sketchfab.com/3d-models/fire-dragon-cf745691e2734c94b7f416232c3d6955
+creatures/sf/icy_dragon (Frost Drake; decimated, its whiskers left out) | icy dragon | chengzijieczj | CC Attribution | https://sketchfab.com/3d-models/icy-dragon-2db9268227b943e6a41e88390f2875a6
+creatures/sf/paluxysaurus (decimated) | Paluxysaurus | Julian Johnson-Mortimer (FreddyFoxFreddy) | CC Attribution | https://sketchfab.com/3d-models/paluxysaurus-afb6b5c7221b4f43a40762cdd9cdf90c
