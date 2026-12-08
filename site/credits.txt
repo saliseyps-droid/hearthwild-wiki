@@ -308,3 +308,20 @@ creatures/sf/icy_dragon (Frost Drake; decimated, its whiskers left out) | icy dr
 creatures/sf/alien_fish (Gloomfin, in the deep sea; decimated) | Alien Fish (animated) | Jungle Jim | CC Attribution | https://sketchfab.com/3d-models/alien-fish-animated-f7f672a642fe4734a889d9482a3d8144
 creatures/sf/magma_hound (Magma Hound, in the Ashen Wastes) | Infernal Magma Hound - Free Lava Creature Asset | Yury Misiyuk (Tim0) | CC Attribution | https://sketchfab.com/3d-models/infernal-magma-hound-free-lava-creature-asset-bd8290074df34eb99f174edb176fcc46
 creatures/sf/phoenix (Phoenix, tamed with berries) | phoenix bird | NORBERTO-3D | CC Attribution | https://sketchfab.com/3d-models/phoenix-bird-844ba0cf144a413ea92c779f18912042
+veg/winter_trees (cut into trees and bushes by tools/split_pack.py) | Low Poly Winter Tree Pack | 99.Miles | CC Attribution | https://sketchfab.com/3d-models/low-poly-winter-tree-pack-824b124215fe4e459b895c9a5ff6f5a5
+veg/desert_peak (a round piece cut out by tools/terrain_piece.py, tinted orange) | FREE - Dry rock sand terrain | josevega | CC Attribution | https://sketchfab.com/3d-models/free-dry-rock-sand-terrain-d8c7c59079c649bfb96ab31afa919378
+veg/dune (a round piece cut out by tools/terrain_piece.py) | Desert Landscape | Šimon Ustal | CC Attribution | https://sketchfab.com/3d-models/desert-landscape-220c14d161e44e83be64f30f2034cf4b
+veg/magic_crystals (the Star Crystals) | Magic crystals | Enn Shtyka | CC Attribution | https://sketchfab.com/3d-models/magic-crystals-f20b3376ef9a4dff8ad27f1402087c52
+veg/mushroom_tree | Mushroom_ Tree | Mahdi | CC Attribution | https://sketchfab.com/3d-models/mushroom--tree-2a6a292cad734915bc6d48eb09efa430
+veg/clovers (its four patches apart, thinned) | Clovers - Plants / Foliage | Studio Lab | CC Attribution | https://sketchfab.com/3d-models/clovers-plants-foliage-d68dc45e329e48e3bc83ecc5448a6c25
+veg/bodhi (leaves thinned by tools/thin_tree.py) | Bodhi Tree | Ashim Shakya | CC Attribution | https://sketchfab.com/3d-models/bodhi-tree-943594369dc84239bc140e6e7d07a005
+veg/gnarl_tree | Tree | DJMaesen | CC Attribution | https://sketchfab.com/3d-models/tree-beab28462a14499ebaf3ea88926da55e
+veg/cinder_cone (a round piece by tools/terrain_piece.py) | volcano | gelmi.com.br | CC Attribution | https://sketchfab.com/3d-models/volcano-136292fd63fc43a5b446d868fcaa7751
+veg/lava_cliff (tinted darker) | Cliff | DJMaesen | CC Attribution | https://sketchfab.com/3d-models/cliff-082da1166a814c6e9c9e6c1b38159e4e
+veg/fly_agaric (the pickable mushrooms; decimated) | Fly Agaric Mushroom | Timothy Hsu | CC Attribution | https://sketchfab.com/3d-models/fly-agaric-mushroom-d6c3876f091b4de49a38553a177bab0f
+veg/brown_mushroom (decimated) | Realistic Mushroom - 01 | SanForge Studio | CC Attribution | https://sketchfab.com/3d-models/realistic-mushroom-01-aededce1ec0f48f8b0f50cc1762a3f86
+veg/lava_field (a round piece by tools/terrain_piece.py) | FREE Lava Zone Environment | Astronaut | CC Attribution | https://sketchfab.com/3d-models/free-lava-zone-environment-37ad172736b9436586fea564f23d10bf
+veg/palm_upward | Plant Series – Palm Tree | UPWARD | CC Attribution | https://sketchfab.com/3d-models/plant-series-palm-tree-e8c0ea53410947b0b7f20d33702f4098
+veg/cydrakoniss (its pot left out) | Alien Plant (Cydrakoniss) | Blake Stahlbaum | CC Attribution | https://sketchfab.com/3d-models/alien-plant-cydrakoniss-d940adfc452146efacc2cbb63fa2c01d
+veg/ice_cluster | Ice Cluster 4 (Free) | chrismartin1337 | CC Attribution | https://sketchfab.com/3d-models/ice-cluster-4-free-5f4edcd6f22242c197bb58405c6063ac
+props/ice_dragon | ice dragon | renelambert | CC Attribution | https://sketchfab.com/3d-models/ice-dragon-4ef3ac18a3834ba1bda8933d04c61f45
