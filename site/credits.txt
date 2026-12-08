@@ -308,7 +308,6 @@ creatures/sf/icy_dragon (Frost Drake; decimated, its whiskers left out) | icy dr
 creatures/sf/alien_fish (Gloomfin, in the deep sea; decimated) | Alien Fish (animated) | Jungle Jim | CC Attribution | https://sketchfab.com/3d-models/alien-fish-animated-f7f672a642fe4734a889d9482a3d8144
 creatures/sf/magma_hound (Magma Hound, in the Ashen Wastes) | Infernal Magma Hound - Free Lava Creature Asset | Yury Misiyuk (Tim0) | CC Attribution | https://sketchfab.com/3d-models/infernal-magma-hound-free-lava-creature-asset-bd8290074df34eb99f174edb176fcc46
 creatures/sf/phoenix (Phoenix, tamed with berries) | phoenix bird | NORBERTO-3D | CC Attribution | https://sketchfab.com/3d-models/phoenix-bird-844ba0cf144a413ea92c779f18912042
-veg/winter_trees (cut into trees and bushes by tools/split_pack.py) | Low Poly Winter Tree Pack | 99.Miles | CC Attribution | https://sketchfab.com/3d-models/low-poly-winter-tree-pack-824b124215fe4e459b895c9a5ff6f5a5
 veg/desert_peak (a round piece cut out by tools/terrain_piece.py, tinted orange) | FREE - Dry rock sand terrain | josevega | CC Attribution | https://sketchfab.com/3d-models/free-dry-rock-sand-terrain-d8c7c59079c649bfb96ab31afa919378
 veg/dune (a round piece cut out by tools/terrain_piece.py) | Desert Landscape | Šimon Ustal | CC Attribution | https://sketchfab.com/3d-models/desert-landscape-220c14d161e44e83be64f30f2034cf4b
 veg/magic_crystals (the Star Crystals) | Magic crystals | Enn Shtyka | CC Attribution | https://sketchfab.com/3d-models/magic-crystals-f20b3376ef9a4dff8ad27f1402087c52
