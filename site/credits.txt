@@ -83,9 +83,9 @@ pond/lily_flower.glb       | Nenuphar | Nicolas Comtois | CC-BY 3.0 | https://po
 pond/cattail_a.glb, cattail_b.glb | Cattail (two) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/9uT74BMpRrl, https://poly.pizza/m/9vCk81sIPve
 veg/old_sakura/, veg/old_sakura_red/ | Cherry trees (pink and red): "Old Tree", its leaves thinned (tools/thin_tree.py) and turned pink or red (tools/blossom.py) | gelmi.com.br (rodrigogelmi) | CC Attribution | https://sketchfab.com/3d-models/old-tree-5793911821d04f73926ac4ab1d46727a
 veg/tree_gn/ (Vine Tree; its see-through cut out, pictures shrunk) | Tree GN | TechArtBGN (Node_Art) | CC Attribution | https://sketchfab.com/3d-models/tree-gn-40da979cb23f492583ec89c4196cff4e
-graveyard/*.glb            | Halloween Bits: grave, gravestone, damaged grave, coffins, post lantern, iron fence (whole and damaged), fence gate, arch gate | Kay Lousberg (KayKit) | CC0 1.0 | https://poly.pizza/u/Kay%20Lousberg
+graveyard/*.glb            | Halloween Bits: gravestone, damaged grave, post lantern, iron fence (whole and damaged) | Kay Lousberg (KayKit) | CC0 1.0 | https://poly.pizza/u/Kay%20Lousberg
 wreck/cart_broken.glb, wreck/cart.glb | Broken Cart, Cart | Quaternius | CC0 1.0 | https://poly.pizza/m/NBDHe8J7f9, https://poly.pizza/m/l7bDe7ak6j
-graveyard/church.glb       | Church (darkened in the game) | Poly by Google | CC-BY 3.0 | https://poly.pizza/m/6vzTphxL9w4
+graveyard/war_church.glb | War Damaged Church (packed with tools/glb/pack.py, its pictures at most 2048 px) | local.yany (https://sketchfab.com/local.yany) | CC-BY 4.0 | https://sketchfab.com/3d-models/war-damaged-church-c82833ce9bb644d9ae3ee5e1c8db7297
 props2/cooking_pot/cooking_pot.glb | Cooking pot on its fire: Poly Haven's Stone Fire Pit and Brass Pot 01 joined by tools/cooking_pot.py | Poly Haven (Brass Pot 01) | CC0 1.0 | https://polyhaven.com/a/brass_pot_01
 props2/garden_bed/garden_bed.glb | Garden bed: Poly Haven's Planter Box 02 made longer and filled with earth (Brown Mud 02) by tools/garden_bed.py | Poly Haven | CC0 1.0 | https://polyhaven.com/a/planter_box_02
 props2/workbench/workbench.glb | Workbench: Poly Haven's Wooden Table 01 raised, with Hand Plane No4, Handsaw Wood and Wooden Hammer 01 on it (tools/workbench.py) | Poly Haven | CC0 1.0 | https://polyhaven.com/models
@@ -99,7 +99,6 @@ creatures/dinos/parasaurolophus.glb (no longer in the game: its skeleton and cli
 creatures/sf/grey_wolf/ | Grey Wolf (put onto the Quaternius wolf's skeleton and clips by tools/rig_transfer.py) | all of life (Xfdfgd) | CC Attribution | https://sketchfab.com/3d-models/grey-wolf-6a9f281a9fb344f3a7b8bcab3c6f4c9a
 creatures/sf/stormjaw/ | Animated Tyrannosaurus Rex Dinosaur Running Loop | LasquetiSpice (LasquetiSpice) | CC Attribution | https://sketchfab.com/3d-models/animated-tyrannosaurus-rex-dinosaur-running-loop-38007d947ae74dea83988cb0b08ee053
 creatures/sf/rex_aa | Tyrannosaurus rex – Animated, Science-Based | Animal Animator (animalanimator), https://animalanimator.com/free-3d-animated-t-rex-reference/ | CC Attribution | https://sketchfab.com/3d-models/tyrannosaurus-rex-animated-science-based-3f39bdd3b5ee4e9494700c6addf51c23 (its eyes and the pink of its mouth darkened)
-creatures/sf/shadowclaw/ | PBR Velociraptor (Animated) | Ferocious Industries (ferociousindustries.matthias) | CC Attribution | https://sketchfab.com/3d-models/pbr-velociraptor-animated-8f1744af7b0847a2aabe3df90be802f0
 creatures/sf/frostclaw/ | Velociraptor | absol (absol_cg) | CC Attribution | https://sketchfab.com/3d-models/velociraptor-59910f5d62f74e558499c166738b0e6d
 creatures/sf/threehorn/ | TRICERA | seth the yutyrannus (slang107123456789) | CC Attribution | https://sketchfab.com/3d-models/tricera-6b0695ecb40a40dabd4f118ee4b729cd
 creatures/sf/emberback/ | STEGO | seth the yutyrannus (slang107123456789) | CC Attribution | https://sketchfab.com/3d-models/stego-b07eb05fa95c413bb928eb2ffbdc9523
@@ -324,3 +323,8 @@ veg/palm_upward | Plant Series – Palm Tree | UPWARD | CC Attribution | https:/
 veg/cydrakoniss (its pot left out) | Alien Plant (Cydrakoniss) | Blake Stahlbaum | CC Attribution | https://sketchfab.com/3d-models/alien-plant-cydrakoniss-d940adfc452146efacc2cbb63fa2c01d
 veg/ice_cluster | Ice Cluster 4 (Free) | chrismartin1337 | CC Attribution | https://sketchfab.com/3d-models/ice-cluster-4-free-5f4edcd6f22242c197bb58405c6063ac
 props/ice_dragon | ice dragon | renelambert | CC Attribution | https://sketchfab.com/3d-models/ice-dragon-4ef3ac18a3834ba1bda8933d04c61f45
+props2/alchemy/cauldron.glb | Cauldron | Quaternius | CC0 1.0 | https://poly.pizza/m/QaWJOPa6Gt (file: https://static.poly.pizza/8c6e4cbc-300b-4e73-b898-3ef4d0ca5672.glb)
+props2/alchemy/potion_1.glb | Potion Bottle (tinted per potion in the game) | Quaternius | CC0 1.0 | https://poly.pizza/m/WJxYta4Z96 (file: https://static.poly.pizza/7cee3dd7-29f1-4ec7-b57b-cecc748860f7.glb)
+props2/alchemy/potion_2.glb | Potion Bottle (tinted per potion in the game) | Quaternius | CC0 1.0 | https://poly.pizza/m/7qbuf1TS8C (file: https://static.poly.pizza/64997fc4-2420-4dec-aa29-b4cd7ef2bcec.glb)
+props2/alchemy/honey_jar.glb | Honey | Kenney | CC0 1.0 | https://poly.pizza/m/p92t5dG8Zd (file: https://static.poly.pizza/5335e44a-06ac-4d35-9c43-f674be0e45c3.glb)
+props2/beehive/beehive.glb | Wicker Basket 02 (the beehive: its lid set on top, packed with tools/glb/pack.py) | Poly Haven (polyhaven.com) | CC0 1.0 | https://polyhaven.com/a/wicker_basket_02
