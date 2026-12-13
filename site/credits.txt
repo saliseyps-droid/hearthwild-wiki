@@ -331,3 +331,18 @@ props2/alchemy/potion_2.glb | Potion Bottle (tinted per potion in the game) | Qu
 props2/alchemy/honey_jar.glb | Honey | Kenney | CC0 1.0 | https://poly.pizza/m/p92t5dG8Zd (file: https://static.poly.pizza/5335e44a-06ac-4d35-9c43-f674be0e45c3.glb)
 props2/beehive/beehive.glb | Wicker Basket 02 (the beehive: its lid set on top, packed with tools/glb/pack.py) | Poly Haven (polyhaven.com) | CC0 1.0 | https://polyhaven.com/a/wicker_basket_02
 props2/archery/archery_target_a.glb, _b, _c (the three colourings of one model, split apart) | Archery Target 01 | zmodpix | CC Attribution 4.0 | https://sketchfab.com/3d-models/archery-target-01-3d5bbe0be61143b0a77eae07abf33cee
+props2/griffin_nest/griffin_nest.glb | Osprey Nest Concept | Ryley Burnett | CC Attribution 4.0 | https://sketchfab.com/3d-models/osprey-nest-concept-430a2d149c49414ca66df5acfacfa4ed
+props2/griffin_nest/griffin_eggs.glb, griffin_egg.glb (the eggs alone, by tools/glb/keep_nodes.py) | Robin Nest - Free Download | Laurie Annis | CC Attribution 4.0 | https://sketchfab.com/3d-models/robin-nest-free-download-0e189096f1aa4996b8afc6c56381529f
+props2/rings/pearl_ring.glb | Ring, Gold with Pearl and Diamonds | LucasNeves | CC Attribution 4.0 | https://sketchfab.com/3d-models/ring-gold-with-pearl-and-diamonds-584751f88d4d4135ad2eee5801b61f5e
+props2/rings/mending_ring.glb | Gold Ancient Ring Green Gem Stone (game-ready) | Delandi | CC Attribution 4.0 | https://sketchfab.com/3d-models/913eef8fe39646be94faa9fdd3626ea8
+props2/rings/starglass_ring.glb | Magic Ring | Snicks | CC Attribution 4.0 | https://sketchfab.com/3d-models/e21a9ec79de54ce0ba010d15c3109fad
+veg/biome2/clay.glb (tinted brown) | A pile of clay | 3dhdscan | CC Attribution 4.0 | https://sketchfab.com/3d-models/c356e6679e8242659adee7f6c6304c37
+veg/biome2/bamboo.glb | bamboo | evolveduk | CC Attribution 4.0 | https://sketchfab.com/3d-models/a02bf0e3ffe44617ad49daf3cd94fe59
+veg/biome2/moonflower.glb (without its ground disc) | Glowing Flower | Mila (Liudmyla) Andrushchenko | CC Attribution 4.0 | https://sketchfab.com/3d-models/f25f5af218694950a1b9a0452046caea
+veg/biome2/wheat.glb | Realistic Wheat | Graphetta | CC Attribution 4.0 | https://sketchfab.com/3d-models/50270968690441d3ad9d2a8924c7338b
+veg/biome2/flax.glb | NZ Flax | toAflame | CC Attribution 4.0 | https://sketchfab.com/3d-models/10ec8061ccc04a9a92760ed1fff3d7eb
+veg/biome2/coconut.glb | Coconut | matousekfoto | CC Attribution 4.0 | https://sketchfab.com/3d-models/afe3221922ef4bdbb0cb25a2656e1afb
+veg/biome2/amber.glb | Mosquito in amber | Loïc Norgeot | CC Attribution 4.0 | https://sketchfab.com/3d-models/53a61d58c09b4d2ab30e269aa3e22078
+props2/ores/silver_vein.glb, sulfur_vein.glb, black_iron_vein.glb, magma_rock.glb (single rocks of the pack, by tools/glb/keep_nodes.py) | [FREE] Lowpoly Volcanic Rocks [Asset Pack] | SimplePolygon | CC Attribution 4.0 | https://sketchfab.com/3d-models/4fe6a72f8afa4bafbd03cf384add10f0
+props2/ores/crystal_4.glb, crystal_5.glb, crystal_7.glb (one colour each, split apart) | Low Poly Dirt Crystals | AK (skaf13) | CC Attribution 4.0 | https://sketchfab.com/3d-models/25334581fbe849cc9e3cbce7b67b5d75
+props2/ores/frost_crystal_vein.glb | Minerals | Frybrix | CC Attribution 4.0 | https://sketchfab.com/3d-models/cab9d55faf0948b9a264d5550ee0f335
