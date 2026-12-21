@@ -45,13 +45,13 @@ h1,h2,h3,.hw-serif{font-family:Alegreya,Georgia,serif;letter-spacing:-.005em}
 .hw-icon-btn:hover{border-color:var(--hw-ember);color:var(--hw-ember)}
 
 /* The hero: the owner's picture of the tropics at sunset */
-.hero{position:relative;min-height:max(54.7vw,520px);display:flex;align-items:flex-end;color:#f4ecd9;
+.hero{position:relative;min-height:clamp(380px,36vw,560px);display:flex;align-items:flex-end;color:#f4ecd9;
  background:#1a1208 url(img/hero.jpg) 45% 0%/cover no-repeat;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;
- background:linear-gradient(180deg,rgba(10,14,15,.15) 0%,rgba(10,14,15,0) 50%,rgba(10,14,15,.55) 78%,var(--hw-bg) 100%),
- linear-gradient(90deg,rgba(10,14,15,.65) 0%,rgba(10,14,15,0) 55%)}
-.hero h1{font-size:clamp(3rem,7.5vw,6.5rem);font-weight:800;line-height:.9;margin:0;text-shadow:0 4px 30px rgba(0,0,0,.55)}
-.hero .lead{font-size:clamp(1.1rem,2vw,1.35rem);max-width:34em;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+ background:linear-gradient(180deg,rgba(10,14,15,.15) 0%,rgba(10,14,15,0) 55%,rgba(10,14,15,.45) 82%,var(--hw-bg) 100%),
+ linear-gradient(270deg,rgba(10,14,15,.7) 0%,rgba(10,14,15,0) 55%)}
+.hero-text{max-width:450px}.hero h1{font-size:clamp(2.8rem,5.5vw,4.8rem);font-weight:800;line-height:.9;margin:0;text-shadow:0 4px 30px rgba(0,0,0,.55)}
+.hero .lead{font-size:clamp(1.05rem,1.5vw,1.2rem);max-width:34em;text-shadow:0 2px 12px rgba(0,0,0,.7)}
 .hero .facts{color:#e8d7b4;font-size:1rem;text-shadow:0 2px 10px rgba(0,0,0,.8)}
 .btn-ember{--bs-btn-bg:var(--hw-ember);--bs-btn-border-color:var(--hw-ember);--bs-btn-color:var(--hw-ember-ink);--bs-btn-hover-bg:#f2b866;
  --bs-btn-hover-border-color:#f2b866;--bs-btn-hover-color:#1b1206;font-weight:700;border-radius:2rem;padding:.55rem 1.3rem}
@@ -133,14 +133,14 @@ footer img{width:56px;height:56px;border-radius:50%}
  <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Zavřít"></button></div>
  <div class="offcanvas-body"><nav class="nav flex-column"><a class="nav-link " href="#o-hre">O hře</a><a class="nav-link " href="#novinky">Novinky</a><a class="nav-link " href="#zaciname">Začínáme</a><a class="nav-link " href="#ovladani">Ovládání</a><a class="nav-link " href="#preziti">Přežití</a><a class="nav-link " href="#boj">Boj</a><a class="nav-link " href="#kraje">Kraje</a><a class="nav-link " href="#bestiar">Bestiář</a><a class="nav-link " href="#zvirata">Ochočování a jízda</a><a class="nav-link " href="#bossove">Bossové</a><a class="nav-link " href="#predmety">Předměty</a><nav class="nav flex-column sub"><a class="nav-link " href="#items-weapon">Zbraně</a><a class="nav-link " href="#items-armor">Zbroj a štíty</a><a class="nav-link " href="#items-tool">Nástroje</a><a class="nav-link " href="#items-food">Jídlo a pití</a><a class="nav-link " href="#items-material">Suroviny</a></nav><a class="nav-link " href="#staveni">Stavění</a><a class="nav-link " href="#vareni">Vaření</a><a class="nav-link " href="#rybareni">Rybaření</a><a class="nav-link " href="#talenty">Třídy a talenty</a><a class="nav-link " href="#ukol">Hlavní úkol</a><a class="nav-link " href="#uspechy">Úspěchy</a><a class="nav-link " href="#vesnice">Vesnice a obchod</a><a class="nav-link " href="#suroviny">Suroviny</a><a class="nav-link " href="#mista">Místa</a><a class="nav-link " href="#postavy">Postavy a vedlejší úkoly</a><a class="nav-link " href="#svet">Svět a události</a><a class="nav-link " href="#multiplayer">Hra více hráčů</a></nav></div></div>
 
-<div class="hero"><div class="container-fluid px-3 px-lg-5 pb-5 pt-5">
+<div class="hero"><div class="container-fluid px-3 px-lg-5 pb-4 pt-5 d-flex justify-content-md-end"><div class="hero-text">
  <h1>Hearthwild</h1>
  <p class="lead mt-3 mb-2">Přežij na ostrově plném dinosaurů, nemrtvých a starých míst. Postav si domov, ochoč si zvířata,
  vypluj na vzdálené ostrovy a poraz strážce hvězdného srdce. Sám nebo s přáteli.</p>
  <p class="facts mb-4">8 krajů, 48 druhů tvorů, 251 předmětů, 146 receptů a 103 stavebních dílů, všechno vypsané přímo z dat hry.</p>
  <div class="d-flex flex-wrap gap-2"><a class="btn btn-ember" href="#zaciname">Začni tady</a>
  <a class="btn btn-ghost" href="#bestiar">Bestiář</a><a class="btn btn-ghost" href="#predmety">Předměty</a><a class="btn btn-ghost" href="#novinky">Co je nového</a></div>
-</div></div>
+</div></div></div>
 
 <div class="container-fluid px-3 px-lg-4"><div class="row">
  <aside class="col-lg-3 col-xxl-2 d-none d-lg-block"><nav id="toc" class="toc" aria-label="Obsah"><a class="nav-link " href="#o-hre">O hře</a><a class="nav-link " href="#novinky">Novinky</a><a class="nav-link " href="#zaciname">Začínáme</a><a class="nav-link " href="#ovladani">Ovládání</a><a class="nav-link " href="#preziti">Přežití</a><a class="nav-link " href="#boj">Boj</a><a class="nav-link " href="#kraje">Kraje</a><a class="nav-link " href="#bestiar">Bestiář</a><a class="nav-link " href="#zvirata">Ochočování a jízda</a><a class="nav-link " href="#bossove">Bossové</a><a class="nav-link " href="#predmety">Předměty</a><nav class="nav flex-column sub"><a class="nav-link " href="#items-weapon">Zbraně</a><a class="nav-link " href="#items-armor">Zbroj a štíty</a><a class="nav-link " href="#items-tool">Nástroje</a><a class="nav-link " href="#items-food">Jídlo a pití</a><a class="nav-link " href="#items-material">Suroviny</a></nav><a class="nav-link " href="#staveni">Stavění</a><a class="nav-link " href="#vareni">Vaření</a><a class="nav-link " href="#rybareni">Rybaření</a><a class="nav-link " href="#talenty">Třídy a talenty</a><a class="nav-link " href="#ukol">Hlavní úkol</a><a class="nav-link " href="#uspechy">Úspěchy</a><a class="nav-link " href="#vesnice">Vesnice a obchod</a><a class="nav-link " href="#suroviny">Suroviny</a><a class="nav-link " href="#mista">Místa</a><a class="nav-link " href="#postavy">Postavy a vedlejší úkoly</a><a class="nav-link " href="#svet">Svět a události</a><a class="nav-link " href="#multiplayer">Hra více hráčů</a></nav></aside>
