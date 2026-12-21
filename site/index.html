@@ -2,6 +2,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hearthwild – wiki</title>
 <meta name="description" content="Wiki hry Hearthwild: kraje, tvorové, předměty, recepty, stavění, úkoly. Psaná z dat hry.">
+<link rel="alternate" hreflang="en" href="en.html">
 <link rel="icon" href="img/raven.png">
 <script>(function(){var t=localStorage.getItem('hw-theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-bs-theme',t)})()</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
@@ -43,6 +44,9 @@ h1,h2,h3,.hw-serif{font-family:Alegreya,Georgia,serif;letter-spacing:-.005em}
 #hits .empty{padding:.6rem .8rem;color:var(--hw-muted)}
 .hw-icon-btn{color:var(--hw-ink);border:1px solid var(--hw-line);border-radius:50%;width:38px;height:38px;display:inline-grid;place-items:center;background:transparent}
 .hw-icon-btn:hover{border-color:var(--hw-ember);color:var(--hw-ember)}
+.hw-lang{color:var(--hw-ink);border:1px solid var(--hw-line);border-radius:2rem;height:38px;padding:0 .8rem;display:inline-grid;place-items:center;
+ text-decoration:none;font-weight:700;font-size:.9rem;letter-spacing:.04em}
+.hw-lang:hover{border-color:var(--hw-ember);color:var(--hw-ember)}
 
 /* The hero: the owner's picture of the tropics at sunset */
 .hero{position:relative;min-height:clamp(380px,36vw,560px);display:flex;align-items:flex-end;color:#f4ecd9;
@@ -125,7 +129,8 @@ footer img{width:56px;height:56px;border-radius:50%}
  <div class="hw-search mx-lg-4" role="search"><i class="bi bi-search" aria-hidden="true"></i>
   <input id="q" class="form-control" type="search" autocomplete="off" placeholder="Hledat tvora, předmět, stavbu…" aria-label="Hledat ve wiki" aria-controls="hits">
   <kbd class="d-none d-md-inline">/</kbd><div id="hits" role="listbox"></div></div>
- <button id="theme" class="hw-icon-btn flex-none ms-auto" type="button" aria-label="Přepnout světlý a tmavý vzhled"><i class="bi"></i></button>
+ <a id="lang" class="hw-lang flex-none ms-auto" href="en.html" hreflang="en" lang="en" title="English version" aria-label="English version">EN</a>
+ <button id="theme" class="hw-icon-btn flex-none" type="button" aria-label="Přepnout světlý a tmavý vzhled"><i class="bi"></i></button>
 </div></header>
 
 <div class="offcanvas offcanvas-start" tabindex="-1" id="menu" aria-labelledby="menu-title">
@@ -318,6 +323,9 @@ svět se objeví i v seznamu online her.</li>
   links.forEach(function(l,k){l.classList.toggle('active',k===i||k===top)});
   if(i>=0){var r=links[i].getBoundingClientRect(),tr=toc.getBoundingClientRect();if(r.top<tr.top||r.bottom>tr.bottom)toc.scrollTop+=r.top-tr.top-tr.height/2}}
  addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy();
+
+ // The other language: the same place on its page.
+ document.getElementById('lang').addEventListener('click',function(ev){ev.preventDefault();location.href=this.getAttribute('href')+location.hash});
 
  // The menu on a phone closes once a place in it is picked.
  var menu=document.getElementById('menu');
