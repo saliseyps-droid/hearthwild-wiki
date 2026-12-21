@@ -69,7 +69,7 @@ h1,h2,h3,.hw-serif{font-family:Alegreya,Georgia,serif;letter-spacing:-.005em}
 
 /* Sections */
 main{padding:1.5rem 0 5rem}
-main section{scroll-margin-top:84px;padding-top:2.6rem;max-width:1240px}
+html{scroll-behavior:smooth}main section{scroll-margin-top:84px;padding-top:2.6rem;max-width:1240px}
 main section>h2{font-size:clamp(2rem,3.6vw,2.7rem);font-weight:800;margin-bottom:1rem;padding-bottom:.55rem;border-bottom:1px solid var(--hw-line)}
 main section>p,main section>ul{max-width:46rem}
 main h3{font-size:1.35rem;font-weight:700;margin:1.6rem 0 .7rem;scroll-margin-top:84px}
@@ -117,7 +117,7 @@ footer img{width:56px;height:56px;border-radius:50%}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 @media (max-width:575.98px){.grid{grid-template-columns:1fr}.hw-brand small{display:none}.pic{width:72px;height:72px}}
 </style></head>
-<body data-bs-spy="scroll" data-bs-target="#toc" data-bs-root-margin="0px 0px -60%" data-bs-smooth-scroll="true">
+<body>
 <a class="visually-hidden-focusable btn btn-ember position-absolute m-2" style="z-index:2000" href="#obsah">Přeskočit na obsah</a>
 <header class="navbar sticky-top hw-bar py-2"><div class="container-fluid px-3 px-lg-4 gap-3 flex-nowrap">
  <button class="hw-icon-btn d-lg-none flex-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu" aria-label="Obsah wiki"><i class="bi bi-list"></i></button>
@@ -307,6 +307,17 @@ svět se objeví i v seznamu online her.</li>
  // A link to a thing lands on it once the fonts and pictures have taken their room.
  function land(){if(location.hash.length>1){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(el)el.scrollIntoView()}}
  if(document.fonts)document.fonts.ready.then(land);window.addEventListener('load',land);
+
+ // The contents follow the reading: the last heading passed is lit, and at the very bottom the last one
+ // (a short last chapter never reaches the top of the screen).
+ var links=[].slice.call(document.querySelectorAll('#toc a')),marks=links.map(function(l){return document.getElementById(l.getAttribute('href').slice(1))});
+ var lit=-1,toc=document.getElementById('toc');
+ function spy(){var i=-1;marks.forEach(function(m,k){if(m&&m.getBoundingClientRect().top<=110)i=k});
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)i=links.length-1;
+  if(i===lit)return;lit=i;var top=i;while(top>0&&links[top].closest('.sub'))top--;
+  links.forEach(function(l,k){l.classList.toggle('active',k===i||k===top)});
+  if(i>=0){var r=links[i].getBoundingClientRect(),tr=toc.getBoundingClientRect();if(r.top<tr.top||r.bottom>tr.bottom)toc.scrollTop+=r.top-tr.top-tr.height/2}}
+ addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy();
 
  // The menu on a phone closes once a place in it is picked.
  var menu=document.getElementById('menu');
