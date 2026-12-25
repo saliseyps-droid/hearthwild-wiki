@@ -26,7 +26,6 @@ building/wood_window.glb   | Wood Window 1          | CircuitZ   | CC0 1.0 | htt
 building/wood_pillar.glb   | Post                   | Quaternius | CC0 1.0 | https://poly.pizza/m/jnuIFJsXZJ (file: https://static.poly.pizza/49cda8ae-d734-4bc3-9a2f-7ddfa92fb824.glb)
 building/stairs.glb        | Wood Stairs 1          | CircuitZ   | CC0 1.0 | https://poly.pizza/m/K2ywsz6TS3 (file: https://static.poly.pizza/ef7c9576-cef3-43ef-aef7-0cf3c2131428.glb)
 props/chest.glb            | Chest                  | Quaternius | CC0 1.0 | https://poly.pizza/m/O72u4Drp8k (file: https://static.poly.pizza/803af4ae-433f-4b05-b1f1-c6a2da02d768.glb)
-props/bed.glb              | Bed Twin               | Quaternius | CC0 1.0 | https://poly.pizza/m/9N9rYOD8On (file: https://static.poly.pizza/324fdae1-9f2e-4a61-9cb4-a56a58e61ed4.glb)
 props/workbench.glb        | Workbench              | Kenney     | CC0 1.0 | https://poly.pizza/m/pX3YnfKa6Q (file: https://static.poly.pizza/bdac0bfa-2f3d-4884-b276-fdddf0d4719e.glb)
 nature/berry_bush.glb      | Bush with Berries      | Quaternius | CC0 1.0 | https://poly.pizza/m/TSbIxkDtxF (file: https://static.poly.pizza/30a7c72d-c014-40c4-8e1d-aaa949ebc465.glb)
 nature/mushroom.glb        | Mushroom               | Quaternius | CC0 1.0 | https://poly.pizza/m/db1tjMhmiA (file: https://static.poly.pizza/c30dcc3b-c43d-4ce8-9b2d-6dd942b81fd7.glb)
@@ -57,7 +56,7 @@ creatures/rabbit/          | Rabbit (rigged, run/jump/sit/die) | Čestmír Damme
 creatures/golem/           | Rock Golem (rigged, idle/walk/run/attack/death; converted from .blend, re-textured with our CC0 rock as its own textures were not published) | hendori-sama, umask007, Dm3d (OpenDungeons) | CC-BY 3.0 | https://opengameart.org/content/rock-golem
 castle/modular_fort_01.glb | Modular Fort 01 (towers, walls, gate) | Rico Cilliers (Poly Haven) | CC0 1.0 | https://polyhaven.com/a/modular_fort_01
 village/house_tall, house_chimney, inn, sawmill, smithy, stable, market (.glb) | Fantasy House (x2), Fantasy Inn, Fantasy Sawmill, Blacksmith, Fantasy Stable, Market Stalls Compact (re-textured with our CC0 Poly Haven plaster, wood, roof and stone) | Quaternius | CC0 1.0 | https://poly.pizza/m/BH2XHWUNmF, /m/dcPho4SUA3, /m/x3ZcGn3jr4, /m/alxTTFjKDM, /m/bV52eTG1Aj, /m/qhNQSOGGbi, /m/fmHUuX9AS3
-village/well, cart, fence, hay, bench (.glb) | Well, Cart, Fence, Hay, Bench | Quaternius | CC0 1.0 | https://poly.pizza/m/QlqncKYxXb, /m/l7bDe7ak6j, /m/e02PFKKhbr, /m/Yu8TOERkpw, /m/7uSlZo3n9Y
+village/well, cart, hay (.glb) | Well, Cart, Hay | Quaternius | CC0 1.0 | https://poly.pizza/m/QlqncKYxXb, /m/l7bDe7ak6j, /m/Yu8TOERkpw
 veg/rock_face_02/, veg/namaqualand_cliff_01/ | Rock Face 02, Namaqualand Cliff 01 (rock towers) | Poly Haven | CC0 1.0 | https://polyhaven.com/a/rock_face_02, https://polyhaven.com/a/namaqualand_cliff_01
 creatures/chicken/         | Chicken (animated) | Čestmír Dammer (CDmir) | CC0 1.0 | https://opengameart.org/content/chicken-animated
 creatures/rooster/         | Rooster (animated) | Čestmír Dammer (CDmir) | CC0 1.0 | https://opengameart.org/content/rooster-animated
@@ -256,6 +255,7 @@ props/sf2/q_pier            | Simple Wooden Pier or Dock | Jungle Jim (jungle_ji
 props/sf2/q_coop            | Chicken Coop (Free) | wolfgar74 | CC Attribution | https://sketchfab.com/3d-models/chicken-coop-free-360923e446994fe8a3db68e016cc57b1
 props/sf2/q_outhouse        | Outhouse | Strifey7 | CC Attribution | https://sketchfab.com/3d-models/outhouse-545355086dbb4b789a9cfe09d0ad5efe
 props/sf2/q_tavern_*        | Medieval Tavern Asset Pack | FireWolf (MatthewTheoblad) | CC Attribution | https://sketchfab.com/3d-models/medieval-tavern-asset-pack-95da3564dbd0489d9854ae89a7a51752
+props2/bench/bench.glb      | The bench of the same pack, shortened (tools/village_bench.py) | FireWolf (MatthewTheoblad) | CC Attribution | https://sketchfab.com/3d-models/medieval-tavern-asset-pack-95da3564dbd0489d9854ae89a7a51752
 props/sf2/q_bed             | Wooden Bed | FlukierJupiter | CC Attribution | https://sketchfab.com/3d-models/wooden-bed-d87c066434b44927b6e864ee354d4f46
 props/sf2/q_anvil           | Asset02 Medieval Anvil | Margot D. (Winterll) | CC Attribution | https://sketchfab.com/3d-models/asset02-medieval-anvil-f6123f83e46345ccac727e35d91392ee
 props/sf2/q_smith_*         | Asset Pack - Blacksmith Equipment | Mike Farrant (MikeFarrant) | CC Attribution | https://sketchfab.com/3d-models/asset-pack-blacksmith-equipment-0f358eaab21d4e70836ad855de34c423
