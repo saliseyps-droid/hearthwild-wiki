@@ -14,7 +14,6 @@ nature/rock_3.glb          | Rock                   | Quaternius | CC0 1.0 | htt
 nature/bush.glb            | Bush                   | Quaternius | CC0 1.0 | https://poly.pizza/m/ooG6CkLyE8 (file: https://static.poly.pizza/6bbb833e-26cb-4bf9-ae67-a31b98e30bd9.glb)
 nature/grass.glb           | Tall Grass             | Quaternius | CC0 1.0 | https://poly.pizza/m/JSIYtscPmP (file: https://static.poly.pizza/83f8e6d6-fa7e-4cd8-a0ef-8c51d0ff4e88.glb)
 props/campfire.glb         | Bonfire                | Quaternius | CC0 1.0 | https://poly.pizza/m/Azj9hJwwwG (file: https://static.poly.pizza/e96d5573-fa3a-47ad-bae0-0ef9640026fa.glb)
-props/wood_log.glb         | Wood Log               | Quaternius | CC0 1.0 | https://poly.pizza/m/L4E32Wee6C (file: https://static.poly.pizza/89d5c7b9-0735-4640-913d-87261dfecd32.glb)
 props/log_pile.glb         | Logs                   | Quaternius | CC0 1.0 | https://poly.pizza/m/fei4I7FfrJ (file: https://static.poly.pizza/3acb6479-f0af-42cf-a8ad-ba2742e4bde7.glb)
 weapons/axe.glb            | Axe                    | Quaternius | CC0 1.0 | https://poly.pizza/m/xEhKbBI0Yp (file: https://static.poly.pizza/621ff071-2e11-45d5-ade1-0214b143676f.glb)
 weapons/sword.glb          | Sword                  | Quaternius | CC0 1.0 | https://poly.pizza/m/9lLmH8Et4K (file: https://static.poly.pizza/65837148-8c3c-42d5-9ce7-c55f9295cc7e.glb)
@@ -55,8 +54,8 @@ veg/moss_01, veg/flower_ursinia, veg/weed_plant_02 | Poly Haven (1k glTF, alpha 
 creatures/rabbit/          | Rabbit (rigged, run/jump/sit/die) | Čestmír Dammer (TinyWorlds), idea Rick Hoppmann & Keppu | CC0 1.0 | https://opengameart.org/content/rabbit-0
 creatures/golem/           | Rock Golem (rigged, idle/walk/run/attack/death; converted from .blend, re-textured with our CC0 rock as its own textures were not published) | hendori-sama, umask007, Dm3d (OpenDungeons) | CC-BY 3.0 | https://opengameart.org/content/rock-golem
 castle/modular_fort_01.glb | Modular Fort 01 (towers, walls, gate) | Rico Cilliers (Poly Haven) | CC0 1.0 | https://polyhaven.com/a/modular_fort_01
-village/house_tall, house_chimney, inn, sawmill, smithy, stable, market (.glb) | Fantasy House (x2), Fantasy Inn, Fantasy Sawmill, Blacksmith, Fantasy Stable, Market Stalls Compact (re-textured with our CC0 Poly Haven plaster, wood, roof and stone) | Quaternius | CC0 1.0 | https://poly.pizza/m/BH2XHWUNmF, /m/dcPho4SUA3, /m/x3ZcGn3jr4, /m/alxTTFjKDM, /m/bV52eTG1Aj, /m/qhNQSOGGbi, /m/fmHUuX9AS3
-village/well, cart, hay (.glb) | Well, Cart, Hay | Quaternius | CC0 1.0 | https://poly.pizza/m/QlqncKYxXb, /m/l7bDe7ak6j, /m/Yu8TOERkpw
+village/house_tall, house_chimney, inn, sawmill, smithy, stable (.glb) | Fantasy House (x2), Fantasy Inn, Fantasy Sawmill, Blacksmith, Fantasy Stable (re-textured with our CC0 Poly Haven plaster, wood, roof and stone) | Quaternius | CC0 1.0 | https://poly.pizza/m/BH2XHWUNmF, /m/dcPho4SUA3, /m/x3ZcGn3jr4, /m/alxTTFjKDM, /m/bV52eTG1Aj, /m/qhNQSOGGbi
+village/well, cart (.glb) | Well, Cart | Quaternius | CC0 1.0 | https://poly.pizza/m/QlqncKYxXb, /m/l7bDe7ak6j
 veg/rock_face_02/, veg/namaqualand_cliff_01/ | Rock Face 02, Namaqualand Cliff 01 (rock towers) | Poly Haven | CC0 1.0 | https://polyhaven.com/a/rock_face_02, https://polyhaven.com/a/namaqualand_cliff_01
 creatures/chicken/         | Chicken (animated) | Čestmír Dammer (CDmir) | CC0 1.0 | https://opengameart.org/content/chicken-animated
 creatures/rooster/         | Rooster (animated) | Čestmír Dammer (CDmir) | CC0 1.0 | https://opengameart.org/content/rooster-animated
@@ -247,8 +246,16 @@ props/sf2/q_runes_0-2       | Runes | OliverMatheGames | CC Attribution | https:
 props/sf2/q_forest_skull    | Forest Skull | FletchTech | CC Attribution | https://sketchfab.com/3d-models/forest-skull-ce4d33f9b9a3440f97aeec7ed9293b79
 props/sf2/q_low_wall        | Low Wall | slls666 | CC Attribution | https://sketchfab.com/3d-models/low-wall-f4a349e24a104118838510736291bb02
 props/sf2/q_market_*        | Medieval Market Asset Pack | vmatthew | CC Attribution | https://sketchfab.com/3d-models/medieval-market-asset-pack-006ffc4ac5f34a1782f567b07e6605f2
-props/sf2/q_stall_a         | Medieval Market Stall Asset 4/4 | Uğur Yakışık (UgurYksk) | CC Attribution | https://sketchfab.com/3d-models/medieval-market-stall-asset-44-cb20f7fb78f84347a1bb3b72403c9944
-props/sf2/q_stall_b         | Medieval Market Stall Assets 3/4 | Uğur Yakışık (UgurYksk) | CC Attribution | https://sketchfab.com/3d-models/medieval-market-stall-assets-34-15bcb394d60e4e12991ccad82bb8214a
+props/sf2/q_stall_check     | Medieval Market Stall Asset Model 1/4 (tools/prep_props.py) | Uğur Yakışık (UgurYksk) | CC Attribution | https://sketchfab.com/3d-models/ee541c999b8a419ebc540d9461b2f693
+props/sf2/q_stall_fruit     | Medieval Market Stall (tools/prep_props.py) | AspectStudio | CC Attribution | https://sketchfab.com/3d-models/b5d87398b87a4e7ab8959da2c6a47056
+props/sf2/q_stall_rugs      | Medieval Market Stall Asset 2/4 (its pipes made wooden) (tools/prep_props.py) | Uğur Yakışık (UgurYksk) | CC Attribution | https://sketchfab.com/3d-models/7b01f8c6175648c6b3d83b6d4058f971
+props/sf2/q_stall_arms      | Medieval Stall (without its dynamite) (tools/prep_props.py) | N.Marius | CC Attribution | https://sketchfab.com/3d-models/c3e0bb503aad4291a4189b7a07ab9a4d
+props/sf2/q_mat_wood        | Tronco Lungo S1 (tools/prep_props.py) | Francesco Coldesina (topfrank2013) | CC Attribution | https://sketchfab.com/3d-models/ea0c3fcfd7cb41968272be417d4dbc06
+props/sf2/q_mat_resin       | Ambre dominicaine (tools/prep_props.py) | Ecole Nationale Supérieure de Géologie (ENSGeologie) | CC Attribution | https://sketchfab.com/3d-models/b550f31eec9b445488154ce5b712ad5d
+props/sf2/q_mat_root        | Ginger Root (tools/prep_props.py) | scbenoit | CC Attribution | https://sketchfab.com/3d-models/6fd78c964e80492d818bad6c130b73e5
+props/sf2/q_mat_living_wood | Simple Mossy Log (tools/prep_props.py) | Kigha | CC Attribution | https://sketchfab.com/3d-models/b458cc1aa6f448e884d50e047e980255
+props/sf2/q_mat_ice_root    | CC0 - Dead Wood 2 (tools/prep_props.py) | plaggy | CC Attribution | https://sketchfab.com/3d-models/898e076697144cffbbf17011bf2e3ac2
+props/sf2/q_mat_cursed_wood | Maple Log (tools/prep_props.py) | nikska | CC Attribution | https://sketchfab.com/3d-models/fad305f15ba44a4c81bc2c99252e8ce0
 props/sf2/q_cart            | Medieval wooden cart | rakutin | CC Attribution | https://sketchfab.com/3d-models/medieval-wooden-cart-c64c942f09a14d15bb4440a9f75a0d9f
 props/sf2/q_tavern_sign     | Medieval tavern sign | AAA (BitoRaccoon) | CC Attribution | https://sketchfab.com/3d-models/medieval-tavern-sign-e5978b8f3ca047a387d5978911836527
 props/sf2/q_pier            | Simple Wooden Pier or Dock | Jungle Jim (jungle_jim) | CC Attribution | https://sketchfab.com/3d-models/simple-wooden-pier-or-dock-5bf117cb734a46559d10971c3098165c
