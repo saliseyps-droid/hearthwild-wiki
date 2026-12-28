@@ -57,7 +57,6 @@ creatures/golem/           | Rock Golem (rigged, idle/walk/run/attack/death; con
 castle/modular_fort_01.glb | Modular Fort 01 (towers, walls, gate) | Rico Cilliers (Poly Haven) | CC0 1.0 | https://polyhaven.com/a/modular_fort_01
 village/house_tall, house_chimney, inn, sawmill, smithy, stable (.glb) | Fantasy House (x2), Fantasy Inn, Fantasy Sawmill, Blacksmith, Fantasy Stable (re-textured with our CC0 Poly Haven plaster, wood, roof and stone) | Quaternius | CC0 1.0 | https://poly.pizza/m/BH2XHWUNmF, /m/dcPho4SUA3, /m/x3ZcGn3jr4, /m/alxTTFjKDM, /m/bV52eTG1Aj, /m/qhNQSOGGbi
 village/well, cart (.glb) | Well, Cart | Quaternius | CC0 1.0 | https://poly.pizza/m/QlqncKYxXb, /m/l7bDe7ak6j
-veg/rock_face_02/, veg/namaqualand_cliff_01/ | Rock Face 02, Namaqualand Cliff 01 (rock towers) | Poly Haven | CC0 1.0 | https://polyhaven.com/a/rock_face_02, https://polyhaven.com/a/namaqualand_cliff_01
 creatures/chicken/         | Chicken (animated) | Čestmír Dammer (CDmir) | CC0 1.0 | https://opengameart.org/content/chicken-animated
 creatures/rooster/         | Rooster (animated) | Čestmír Dammer (CDmir) | CC0 1.0 | https://opengameart.org/content/rooster-animated
 npc/*.glb                  | Villagers made with MakeHuman / MPFB2 (base body, skins, eyes, system hair: CC0, MakeHuman team) and community clothes listed below; rig "mixamo" from MPFB2 | MakeHuman community | CC0 1.0 | https://static.makehumancommunity.org
